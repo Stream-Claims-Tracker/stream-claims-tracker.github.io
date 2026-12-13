@@ -86,11 +86,17 @@ footer{color:var(--mute);font-size:13px;padding-top:28px;padding-bottom:40px}
 .sct nav a.here{color:var(--s-ink);font-weight:600;border-bottom-color:var(--s-ink)}
 .sct .dt{width:9px;height:9px;border-radius:50%;display:inline-block}
 .sct .nt{max-width:1240px;margin:0 auto;padding:0 20px 10px;color:var(--s-mute);font-size:13.5px}
-</style><div class="sct"><div class="in"><a class="brand" href="index.html">Stream Claims Tracker<i style="background:#e03e44"></i><i style="background:#257de0"></i><i style="background:#d99a00"></i></a><nav aria-label="Pages"><a href="index.html">Feed</a><a href="hasan.html"><i class="dt" style="background:#e03e44"></i>Hasan Piker</a><a href="fuentes.html"><i class="dt" style="background:#257de0"></i>Nick Fuentes</a><a href="asmongold.html"><i class="dt" style="background:#d99a00"></i>Asmongold</a><a href="mentions.html">Mentions</a><a href="timeline.html">Timeline</a><a href="timeline-hasan.html">Hasan&#x27;s side</a><a href="timeline-fuentes.html" class="here" aria-current="page">Fuentes&#x27;s side</a><a href="overview.html">All pages</a></nav></div><div class="nt">This site summarizes what Asmongold (Zach), Hasan Piker, Nick Fuentes and others said in videos and posts. A claim marked “not checked” is an allegation by the person named, not an established fact. A claim counts as checked only where a cited public source backs it or contradicts it. Timestamps come from YouTube auto captions, so wording can be off; follow the links to hear the words yourself.</div></div>
+.sct .nt summary{cursor:pointer;width:max-content}
+.sct .nt p{margin:6px 0 0}
+.sct .tabs{max-width:1240px;margin:0 auto;padding:0 20px 10px;display:flex;gap:8px;flex-wrap:wrap}
+.sct .tabs a{color:var(--s-ink);text-decoration:none;border:1px solid var(--s-line);border-radius:999px;padding:5px 12px;font-size:14px}
+.sct .tabs a.on{background:var(--s-ink);color:var(--s-bg);border-color:var(--s-ink)}
+details.hw summary{cursor:pointer;color:inherit;opacity:.8}
+</style><div class="sct"><div class="in"><a class="brand" href="index.html">Stream Claims Tracker<i style="background:#e03e44"></i><i style="background:#257de0"></i><i style="background:#d99a00"></i></a><nav aria-label="Pages"><a href="index.html">Feed</a><a href="hasan.html"><i class="dt" style="background:#e03e44"></i>Hasan Piker</a><a href="fuentes.html"><i class="dt" style="background:#257de0"></i>Nick Fuentes</a><a href="asmongold.html"><i class="dt" style="background:#d99a00"></i>Asmongold</a><a href="mentions.html">Mentions</a><a href="timeline.html" class="here" aria-current="page">Charts</a><a href="overview.html">All pages</a></nav></div><div class="tabs" role="navigation" aria-label="Charts"><a href="timeline.html">Everyone</a><a href="timeline-hasan.html">Hasan&#x27;s side</a><a href="timeline-fuentes.html" class="on" aria-current="page">Fuentes&#x27;s side</a></div><details class="nt"><summary>About this site</summary><p>This site summarizes what Asmongold (Zach), Hasan Piker, Nick Fuentes and others said in videos and posts. A claim marked “not checked” is an allegation by the person named, not an established fact. A claim counts as checked only where a cited public source backs it or contradicts it. Timestamps come from YouTube auto captions, so wording can be off; follow the links to hear the words yourself.</p></details></div>
 <header>
 <span class="tab">YouTube drama tracker</span>
 <h1 id="hed"></h1>
-<p class="dek" id="dek"></p>
+<details class="hw"><summary>How this chart works</summary><p class="dek" id="dek"></p></details>
 </header>
 <main>
 <div class="figs" id="figs"></div>
@@ -111,7 +117,6 @@ footer{color:var(--mute);font-size:13px;padding-top:28px;padding-bottom:40px}
 
 <section>
 <h2 id="vhed"></h2>
-<p class="dek" style="margin:0" id="vdek"></p>
 <div class="seg" role="group" aria-label="Which claims to count">
 <button type="button" id="mAll" aria-pressed="true">All claims logged</button>
 <button type="button" id="mFalse" aria-pressed="false">Shown false by a source</button>
@@ -124,7 +129,7 @@ footer{color:var(--mute);font-size:13px;padding-top:28px;padding-bottom:40px}
 </div>
 </div>
 <details>
-<summary>What counts as a claim here</summary>
+<summary>How to read this diagram</summary><p class="dek" id="vdek"></p>
 <p id="vwhat"></p>
 <p>"All claims logged" counts every claim, checked or not, so most of it is still only what was said on stream. "Shown false by a source" counts only claims where a cited source shows that person's statement was untrue.</p>
 <p>Dates: the day the claim was made where the source gives it, or the 1st of the month when only the month is known. Claims from a video are placed on the video's date. Claims from before the chart starts count from the start.</p>
@@ -138,16 +143,11 @@ footer{color:var(--mute);font-size:13px;padding-top:28px;padding-bottom:40px}
 <div id="list"></div>
 </section>
 <section>
-<h2>Where this comes from</h2>
-<div class="panel">
+<details><summary>Where this comes from</summary><div class="panel">
 <p id="vsrc"></p>
 <p>Claims: rows from the three claims trackers, counted once each. A claim from a video is placed on the video's date; others on the date or month the source gives. A claim marked "not checked" is only what was said on stream.</p>
 <p id="srcs"></p>
-</div>
-<details>
-<summary>How to add channels, people or claims</summary>
-<p>All the data sits in four lists at the top of the page script: PEOPLE, CHANNELS, VIDEOS and CLAIMS. A new person needs one PEOPLE row (name and colour). A new channel needs one CHANNELS row with its owner, and its videos go in VIDEOS with that channel's handle. The chart, filters, counts and month list pick them up on their own.</p>
-</details>
+</div></details>
 </section>
 </div>
 </main>
@@ -160,7 +160,7 @@ const CHANNELS = [{"handle": "Rumble: Nicholas J. Fuentes", "name": "Nicholas J.
 const VIDEOS = [];
 const CLAIMS = [{"people": ["hasan"], "by": "Fuentes, in a post Zach reads", "text": "Hasan opposes paid foreign influence while speaking at an event a foreign government paid for", "status": "unchecked", "falseBy": [], "refs": "Hasan tracker 22, Fuentes tracker 11", "vid": "BQhnPEVjh9Y", "vtitle": "Hasan thought I'd take the bait..", "time": "14:16", "sec": 856, "d": "2026-12-09", "prec": "video"}, {"people": ["fuentes"], "by": "Fuentes", "text": "Fuentes said Jeffrey Epstein was \"not a pedophile\"; Epstein's known victims included teenagers", "status": "fails", "falseBy": ["fuentes"], "refs": "Fuentes tracker 4", "d": "2026-01-01", "prec": "month"}, {"people": ["fuentes"], "by": "Fuentes", "text": "Fuentes said COVID-19 vaccines are \"gene therapy\" that changes your DNA", "status": "fails", "falseBy": ["fuentes"], "refs": "Fuentes tracker 5", "d": null, "prec": null, "year": "2021"}, {"people": ["fuentes"], "by": "Fuentes", "text": "Fuentes's claims about casualty numbers and Russia's motives in the Ukraine war", "status": "fails", "falseBy": ["fuentes"], "refs": "Fuentes tracker 6", "d": "2022-02-01", "prec": "month"}, {"people": ["asmongold", "hasan"], "by": "Fuentes, on Asmongold's Twitch stream", "text": "Fuentes said Asmongold is honest and not \"extremely\" right-wing, and called Hasan a \"psycho leftist\"", "status": "unclear", "falseBy": [], "refs": "Fuentes tracker 7", "d": "2025-11-19", "prec": "day"}, {"people": ["fuentes"], "by": "Fuentes (likely)", "text": "The left wants Fuentes and other Israel-critical influencers dead, silenced, debanked and deplatformed", "status": "unclear", "falseBy": [], "refs": "Fuentes tracker 10", "vid": "ClR5gpdOYpc", "vtitle": "Nick Fuentes is going viral after this", "time": "1:11", "sec": 71, "d": "2026-04-30", "prec": "video"}, {"people": ["hasan"], "by": "Fuentes, on X", "text": "Hasan belongs in prison \"forever\"", "status": "unclear", "falseBy": [], "refs": "Hasan tracker 23", "d": "2026-05-24", "prec": "day"}, {"people": ["hasan"], "by": "Fuentes, on X", "text": "Implied: Hasan is someone Trump could deport; he was born in New Jersey, so he is a US citizen", "status": "unclear", "falseBy": [], "refs": "Hasan tracker 24", "d": "2026-07-06", "prec": "day"}, {"people": ["hasan"], "by": "Fuentes, on X", "text": "Hasan has been \"rehabilitated despite his animal abuse and support for terrorism\"", "status": "unchecked", "falseBy": [], "refs": "Hasan tracker 25", "d": "2026-08-05", "prec": "day"}, {"people": ["hasan"], "by": "Fuentes, on X, replying to Hasan", "text": "In 2021 Hasan was \"doing a podcast with a Zionist Jew\" whose wife served in the IDF", "status": "unclear", "falseBy": [], "refs": "Hasan tracker 26", "d": "2026-12-08", "prec": "day"}];
 const STATUS = {unchecked:"Alleged, not checked",holds:"Checked: claim holds",fails:"Checked: claim fails, shown false",unclear:"Unclear",right:"Shown to be right"};
-const SOURCES = [{"name": "Hasan claims tracker", "url": "hasan.html"}, {"name": "Fuentes claims tracker", "url": "fuentes.html"}, {"name": "Asmongold claims tracker", "url": "asmongold.html"}];
+const SOURCES = [{"name": "Hasan claims tracker", "url": "hasan-tracker.html"}, {"name": "Fuentes claims tracker", "url": "fuentes-tracker.html"}, {"name": "Asmongold claims tracker", "url": "asmongold-tracker.html"}];
 /* ---- end data ---- */
 
 const $ = s => document.querySelector(s);

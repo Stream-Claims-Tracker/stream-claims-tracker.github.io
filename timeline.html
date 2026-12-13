@@ -86,11 +86,17 @@ footer{color:var(--mute);font-size:13px;padding-top:28px;padding-bottom:40px}
 .sct nav a.here{color:var(--s-ink);font-weight:600;border-bottom-color:var(--s-ink)}
 .sct .dt{width:9px;height:9px;border-radius:50%;display:inline-block}
 .sct .nt{max-width:1240px;margin:0 auto;padding:0 20px 10px;color:var(--s-mute);font-size:13.5px}
-</style><div class="sct"><div class="in"><a class="brand" href="index.html">Stream Claims Tracker<i style="background:#e03e44"></i><i style="background:#257de0"></i><i style="background:#d99a00"></i></a><nav aria-label="Pages"><a href="index.html">Feed</a><a href="hasan.html"><i class="dt" style="background:#e03e44"></i>Hasan Piker</a><a href="fuentes.html"><i class="dt" style="background:#257de0"></i>Nick Fuentes</a><a href="asmongold.html"><i class="dt" style="background:#d99a00"></i>Asmongold</a><a href="mentions.html">Mentions</a><a href="timeline.html" class="here" aria-current="page">Timeline</a><a href="timeline-hasan.html">Hasan&#x27;s side</a><a href="timeline-fuentes.html">Fuentes&#x27;s side</a><a href="overview.html">All pages</a></nav></div><div class="nt">This site summarizes what Asmongold (Zach), Hasan Piker, Nick Fuentes and others said in videos and posts. A claim marked “not checked” is an allegation by the person named, not an established fact. A claim counts as checked only where a cited public source backs it or contradicts it. Timestamps come from YouTube auto captions, so wording can be off; follow the links to hear the words yourself.</div></div>
+.sct .nt summary{cursor:pointer;width:max-content}
+.sct .nt p{margin:6px 0 0}
+.sct .tabs{max-width:1240px;margin:0 auto;padding:0 20px 10px;display:flex;gap:8px;flex-wrap:wrap}
+.sct .tabs a{color:var(--s-ink);text-decoration:none;border:1px solid var(--s-line);border-radius:999px;padding:5px 12px;font-size:14px}
+.sct .tabs a.on{background:var(--s-ink);color:var(--s-bg);border-color:var(--s-ink)}
+details.hw summary{cursor:pointer;color:inherit;opacity:.8}
+</style><div class="sct"><div class="in"><a class="brand" href="index.html">Stream Claims Tracker<i style="background:#e03e44"></i><i style="background:#257de0"></i><i style="background:#d99a00"></i></a><nav aria-label="Pages"><a href="index.html">Feed</a><a href="hasan.html"><i class="dt" style="background:#e03e44"></i>Hasan Piker</a><a href="fuentes.html"><i class="dt" style="background:#257de0"></i>Nick Fuentes</a><a href="asmongold.html"><i class="dt" style="background:#d99a00"></i>Asmongold</a><a href="mentions.html">Mentions</a><a href="timeline.html" class="here" aria-current="page">Charts</a><a href="overview.html">All pages</a></nav></div><div class="tabs" role="navigation" aria-label="Charts"><a href="timeline.html" class="on" aria-current="page">Everyone</a><a href="timeline-hasan.html">Hasan&#x27;s side</a><a href="timeline-fuentes.html">Fuentes&#x27;s side</a></div><details class="nt"><summary>About this site</summary><p>This site summarizes what Asmongold (Zach), Hasan Piker, Nick Fuentes and others said in videos and posts. A claim marked “not checked” is an allegation by the person named, not an established fact. A claim counts as checked only where a cited public source backs it or contradicts it. Timestamps come from YouTube auto captions, so wording can be off; follow the links to hear the words yourself.</p></details></div>
 <header>
 <span class="tab">YouTube drama tracker</span>
 <h1 id="hed">Asmongold's videos about Hasan Piker, month by month</h1>
-<p class="dek" id="dek">Every Asmongold upload whose title names Hasan Piker or Nick Fuentes, plus the claims logged in the trackers. Drag the date to replay how it built up.</p>
+<details class="hw"><summary>How this chart works</summary><p class="dek" id="dek">Every Asmongold upload whose title names Hasan Piker or Nick Fuentes, plus the claims logged in the trackers. Drag the date to replay how it built up.</p></details>
 </header>
 <main>
 <div class="figs" id="figs"></div>
@@ -111,7 +117,6 @@ footer{color:var(--mute);font-size:13px;padding-top:28px;padding-bottom:40px}
 
 <section>
 <h2 id="vhed">Claims against each person, as a Venn diagram</h2>
-<p class="dek" style="margin:0">Each circle's area grows with the claims logged against that person up to the date on the slider. Where circles overlap, the claim involves two or all three of them.</p>
 <div class="seg" role="group" aria-label="Which claims to count">
 <button type="button" id="mAll" aria-pressed="true">All claims logged</button>
 <button type="button" id="mFalse" aria-pressed="false">Shown false by a source</button>
@@ -124,7 +129,7 @@ footer{color:var(--mute);font-size:13px;padding-top:28px;padding-bottom:40px}
 </div>
 </div>
 <details>
-<summary>What counts as a claim here</summary>
+<summary>How to read this diagram</summary><p class="dek">Each circle's area grows with the claims logged against that person up to the date on the slider. Where circles overlap, the claim involves two or all three of them.</p>
 <p>A claim is one row of the Hasan, Fuentes or Asmongold trackers saying that person lied, said something false or did something harmful. A row that appears in two trackers counts once. It sits in the circle of each person whose words or conduct it questions; a dispute between two of them (one says something about the other, who calls it false) sits in their overlap. Points where someone was shown right are not counted.</p>
 <p>"All claims logged" counts every claim, checked or not, so most of it is still only what was said on stream. "Shown false by a source" counts only claims where a cited source shows that person's statement was untrue.</p>
 <p>Dates: the day the claim was made where the source gives it, or the 1st of the month when only the month is known. Claims from a video are placed on the video's date. Claims from before the chart starts count from the start.</p>
@@ -138,16 +143,11 @@ footer{color:var(--mute);font-size:13px;padding-top:28px;padding-bottom:40px}
 <div id="list"></div>
 </section>
 <section>
-<h2>Where this comes from</h2>
-<div class="panel">
+<details><summary>Where this comes from</summary><div class="panel">
 <p>Videos: a title search of every upload on the channels listed above, run Dec 13, 2026. A video counts once its title names the person, so videos that only mention them in the description or on screen are not here yet. That search is still running.</p>
 <p>Claims: rows from the three claims trackers, counted once each. A claim from a video is placed on the video's date; others on the date or month the source gives. A claim marked "not checked" is only what was said on stream.</p>
 <p id="srcs"></p>
-</div>
-<details>
-<summary>How to add channels, people or claims</summary>
-<p>All the data sits in four lists at the top of the page script: PEOPLE, CHANNELS, VIDEOS and CLAIMS. A new person needs one PEOPLE row (name and colour). A new channel needs one CHANNELS row with its owner, and its videos go in VIDEOS with that channel's handle. The chart, filters, counts and month list pick them up on their own.</p>
-</details>
+</div></details>
 </section>
 </div>
 </main>
@@ -1513,15 +1513,15 @@ const STATUS = {unchecked:"Alleged, not checked",holds:"Checked: claim holds",fa
 const SOURCES = [
 {
 "name": "Hasan claims tracker",
-"url": "hasan.html"
+"url": "hasan-tracker.html"
 },
 {
 "name": "Fuentes claims tracker",
-"url": "fuentes.html"
+"url": "fuentes-tracker.html"
 },
 {
 "name": "Asmongold claims tracker",
-"url": "asmongold.html"
+"url": "asmongold-tracker.html"
 }
 ];
 /* ---- end data ---- */

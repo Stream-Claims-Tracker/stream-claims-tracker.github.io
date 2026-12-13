@@ -86,11 +86,17 @@ footer{color:var(--mute);font-size:13px;padding-top:28px;padding-bottom:40px}
 .sct nav a.here{color:var(--s-ink);font-weight:600;border-bottom-color:var(--s-ink)}
 .sct .dt{width:9px;height:9px;border-radius:50%;display:inline-block}
 .sct .nt{max-width:1240px;margin:0 auto;padding:0 20px 10px;color:var(--s-mute);font-size:13.5px}
-</style><div class="sct"><div class="in"><a class="brand" href="index.html">Stream Claims Tracker<i style="background:#e03e44"></i><i style="background:#257de0"></i><i style="background:#d99a00"></i></a><nav aria-label="Pages"><a href="index.html">Feed</a><a href="hasan.html"><i class="dt" style="background:#e03e44"></i>Hasan Piker</a><a href="fuentes.html"><i class="dt" style="background:#257de0"></i>Nick Fuentes</a><a href="asmongold.html"><i class="dt" style="background:#d99a00"></i>Asmongold</a><a href="mentions.html">Mentions</a><a href="timeline.html">Timeline</a><a href="timeline-hasan.html" class="here" aria-current="page">Hasan&#x27;s side</a><a href="timeline-fuentes.html">Fuentes&#x27;s side</a><a href="overview.html">All pages</a></nav></div><div class="nt">This site summarizes what Asmongold (Zach), Hasan Piker, Nick Fuentes and others said in videos and posts. A claim marked “not checked” is an allegation by the person named, not an established fact. A claim counts as checked only where a cited public source backs it or contradicts it. Timestamps come from YouTube auto captions, so wording can be off; follow the links to hear the words yourself.</div></div>
+.sct .nt summary{cursor:pointer;width:max-content}
+.sct .nt p{margin:6px 0 0}
+.sct .tabs{max-width:1240px;margin:0 auto;padding:0 20px 10px;display:flex;gap:8px;flex-wrap:wrap}
+.sct .tabs a{color:var(--s-ink);text-decoration:none;border:1px solid var(--s-line);border-radius:999px;padding:5px 12px;font-size:14px}
+.sct .tabs a.on{background:var(--s-ink);color:var(--s-bg);border-color:var(--s-ink)}
+details.hw summary{cursor:pointer;color:inherit;opacity:.8}
+</style><div class="sct"><div class="in"><a class="brand" href="index.html">Stream Claims Tracker<i style="background:#e03e44"></i><i style="background:#257de0"></i><i style="background:#d99a00"></i></a><nav aria-label="Pages"><a href="index.html">Feed</a><a href="hasan.html"><i class="dt" style="background:#e03e44"></i>Hasan Piker</a><a href="fuentes.html"><i class="dt" style="background:#257de0"></i>Nick Fuentes</a><a href="asmongold.html"><i class="dt" style="background:#d99a00"></i>Asmongold</a><a href="mentions.html">Mentions</a><a href="timeline.html" class="here" aria-current="page">Charts</a><a href="overview.html">All pages</a></nav></div><div class="tabs" role="navigation" aria-label="Charts"><a href="timeline.html">Everyone</a><a href="timeline-hasan.html" class="on" aria-current="page">Hasan&#x27;s side</a><a href="timeline-fuentes.html">Fuentes&#x27;s side</a></div><details class="nt"><summary>About this site</summary><p>This site summarizes what Asmongold (Zach), Hasan Piker, Nick Fuentes and others said in videos and posts. A claim marked “not checked” is an allegation by the person named, not an established fact. A claim counts as checked only where a cited public source backs it or contradicts it. Timestamps come from YouTube auto captions, so wording can be off; follow the links to hear the words yourself.</p></details></div>
 <header>
 <span class="tab">YouTube drama tracker</span>
 <h1 id="hed"></h1>
-<p class="dek" id="dek"></p>
+<details class="hw"><summary>How this chart works</summary><p class="dek" id="dek"></p></details>
 </header>
 <main>
 <div class="figs" id="figs"></div>
@@ -111,7 +117,6 @@ footer{color:var(--mute);font-size:13px;padding-top:28px;padding-bottom:40px}
 
 <section>
 <h2 id="vhed"></h2>
-<p class="dek" style="margin:0" id="vdek"></p>
 <div class="seg" role="group" aria-label="Which claims to count">
 <button type="button" id="mAll" aria-pressed="true">All claims logged</button>
 <button type="button" id="mFalse" aria-pressed="false">Shown false by a source</button>
@@ -124,7 +129,7 @@ footer{color:var(--mute);font-size:13px;padding-top:28px;padding-bottom:40px}
 </div>
 </div>
 <details>
-<summary>What counts as a claim here</summary>
+<summary>How to read this diagram</summary><p class="dek" id="vdek"></p>
 <p id="vwhat"></p>
 <p>"All claims logged" counts every claim, checked or not, so most of it is still only what was said on stream. "Shown false by a source" counts only claims where a cited source shows that person's statement was untrue.</p>
 <p>Dates: the day the claim was made where the source gives it, or the 1st of the month when only the month is known. Claims from a video are placed on the video's date. Claims from before the chart starts count from the start.</p>
@@ -138,16 +143,11 @@ footer{color:var(--mute);font-size:13px;padding-top:28px;padding-bottom:40px}
 <div id="list"></div>
 </section>
 <section>
-<h2>Where this comes from</h2>
-<div class="panel">
+<details><summary>Where this comes from</summary><div class="panel">
 <p id="vsrc"></p>
 <p>Claims: rows from the three claims trackers, counted once each. A claim from a video is placed on the video's date; others on the date or month the source gives. A claim marked "not checked" is only what was said on stream.</p>
 <p id="srcs"></p>
-</div>
-<details>
-<summary>How to add channels, people or claims</summary>
-<p>All the data sits in four lists at the top of the page script: PEOPLE, CHANNELS, VIDEOS and CLAIMS. A new person needs one PEOPLE row (name and colour). A new channel needs one CHANNELS row with its owner, and its videos go in VIDEOS with that channel's handle. The chart, filters, counts and month list pick them up on their own.</p>
-</details>
+</div></details>
 </section>
 </div>
 </main>
@@ -160,7 +160,7 @@ const CHANNELS = [{"handle": "@hasanabi", "name": "HasanAbi", "owner": "hasan"},
 const VIDEOS = [];
 const CLAIMS = [{"people": ["asmongold"], "by": "Hasan; Zach disputes it", "text": "After a mosque shooting, Hasan put Asmongold on a \"pipeline\" toward neo-Nazis; Zach says Hasan made it up", "status": "unclear", "falseBy": [], "refs": "Hasan tracker 1, Asmongold tracker 1", "vid": "PdVA-eBvyOw", "vtitle": "What the f*ck is Hasan doing..", "time": "0:41", "sec": 41, "d": "2026-12-12", "prec": "video"}, {"people": ["asmongold"], "by": "Hasan; Zach disputes it", "text": "Asmongold has drawn huge view counts by lying about Hasan almost daily", "status": "unchecked", "falseBy": [], "refs": "Asmongold tracker 11", "vid": "NOAUw3Fw7qc", "vtitle": "Hasan tried to dig up dirt on me..", "time": "17:14", "sec": 1034, "d": "2026-09-30", "prec": "video"}, {"people": ["asmongold"], "by": "Hasan, in a tweet; Zach disputes it", "text": "Asmongold, a former welfare recipient, now wants welfare cut", "status": "unchecked", "falseBy": [], "refs": "Asmongold tracker 13", "vid": "NOAUw3Fw7qc", "vtitle": "Hasan tried to dig up dirt on me..", "time": "8:22", "sec": 502, "d": "2026-09-30", "prec": "video"}, {"people": ["asmongold"], "by": "Hasan, as Zach tells it; Zach disputes it", "text": "Asmongold complained about \"black fatigue\"", "status": "unchecked", "falseBy": [], "refs": "Asmongold tracker 14", "vid": "VVQsY5EQ3EQ", "vtitle": "Hasan is lying again.. Lawyer says it's defamation", "time": "7:18", "sec": 438, "d": "2025-07-06", "prec": "video"}, {"people": ["asmongold"], "by": "Hasan, recounting a dinner; Zach doubts it", "text": "Tucker Carlson called Asmongold the most repulsive thing he'd been shown", "status": "unchecked", "falseBy": [], "refs": "Asmongold tracker 15", "vid": "BQhnPEVjh9Y", "vtitle": "Hasan thought I'd take the bait..", "time": "1:59", "sec": 119, "d": "2026-12-09", "prec": "video"}, {"people": ["asmongold"], "by": "Hasan; Zach disputes it", "text": "Asmongold is the conservative movement's biggest creator", "status": "unclear", "falseBy": [], "refs": "Asmongold tracker 16", "vid": "BQhnPEVjh9Y", "vtitle": "Hasan thought I'd take the bait..", "time": "0:46", "sec": 46, "d": "2026-12-09", "prec": "video"}, {"people": ["asmongold"], "by": "Hasan, in tweets Zach reads", "text": "Asmongold review-bombs games he calls woke and targets developers with his audience", "status": "unchecked", "falseBy": [], "refs": "Asmongold tracker 18", "vid": "PdVA-eBvyOw", "vtitle": "What the f*ck is Hasan doing..", "time": "25:14", "sec": 1514, "d": "2026-12-12", "prec": "video"}, {"people": ["fuentes"], "by": "Hasan; Zach disputes it", "text": "Fuentes is a grifter doing hasbara (pro-Israel messaging)", "status": "unclear", "falseBy": [], "refs": "Fuentes tracker 12", "vid": "BQhnPEVjh9Y", "vtitle": "Hasan thought I'd take the bait..", "time": "17:42", "sec": 1062, "d": "2026-12-09", "prec": "video"}, {"people": ["fuentes"], "by": "Hasan (likely); Zach mocks it", "text": "The likes on Fuentes's post were botted", "status": "unchecked", "falseBy": [], "refs": "Fuentes tracker 13", "vid": "BQhnPEVjh9Y", "vtitle": "Hasan thought I'd take the bait..", "time": "14:26", "sec": 866, "d": "2026-12-09", "prec": "video"}, {"people": ["fuentes"], "by": "Hasan; Zach disputes it", "text": "Fuentes played a role in the radicalization pipeline behind the mosque shooting", "status": "unchecked", "falseBy": [], "refs": "Fuentes tracker 14", "vid": "PdVA-eBvyOw", "vtitle": "What the f*ck is Hasan doing..", "time": "0:07", "sec": 7, "d": "2026-12-12", "prec": "video"}, {"people": ["fuentes"], "by": "Hasan, on X", "text": "Fuentes was at January 6", "status": "holds", "falseBy": [], "refs": "Fuentes tracker 15", "d": "2026-12-08", "prec": "day"}, {"people": ["asmongold"], "by": "Hasan, on X", "text": "Asmongold calls smaller game characters' breasts a free speech issue but not the detention of Mahmoud Khalil", "status": "unclear", "falseBy": [], "refs": "Asmongold tracker 20", "d": "2025-03-12", "prec": "day"}, {"people": ["asmongold"], "by": "Hasan, on X", "text": "Asmongold was banned \"for advocating to murder migrant children\" and doubled down", "status": "unclear", "falseBy": [], "refs": "Asmongold tracker 21", "d": "2026-08-10", "prec": "day"}, {"people": ["asmongold"], "by": "Hasan, on X", "text": "Asmongold turns talk about \"greedy oligarchs\" into \"racial resentment politics\"", "status": "unclear", "falseBy": [], "refs": "Asmongold tracker 22", "d": "2026-12-09", "prec": "day"}];
 const STATUS = {unchecked:"Alleged, not checked",holds:"Checked: claim holds",fails:"Checked: claim fails, shown false",unclear:"Unclear",right:"Shown to be right"};
-const SOURCES = [{"name": "Hasan claims tracker", "url": "hasan.html"}, {"name": "Fuentes claims tracker", "url": "fuentes.html"}, {"name": "Asmongold claims tracker", "url": "asmongold.html"}];
+const SOURCES = [{"name": "Hasan claims tracker", "url": "hasan-tracker.html"}, {"name": "Fuentes claims tracker", "url": "fuentes-tracker.html"}, {"name": "Asmongold claims tracker", "url": "asmongold-tracker.html"}];
 /* ---- end data ---- */
 
 const $ = s => document.querySelector(s);
