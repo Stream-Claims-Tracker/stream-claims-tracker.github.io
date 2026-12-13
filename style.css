@@ -132,6 +132,14 @@ footer{margin-top:44px;color:var(--mute);font-size:13px;border-top:1px solid var
 .seg{font:inherit;font-size:14px;font-weight:600;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:3px 12px 3px 10px;cursor:pointer}
 .seg::before{content:"";display:inline-block;border-style:solid;border-width:5px 0 5px 8px;border-color:transparent transparent transparent currentColor;margin-right:6px}
 .seg:hover{border-color:var(--mute)}
+.ctoggle{display:flex;align-items:center;gap:8px;width:100%;background:none;border:0;border-top:1px solid var(--line);padding:10px 16px;font:600 14.5px/1.3 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--link,#1c64c4);cursor:pointer;text-align:left}
+.ctoggle::before{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(-45deg);transition:transform .15s}
+.ctoggle[aria-expanded=true]::before{transform:rotate(45deg)}
+.ctoggle:focus-visible{outline:2px solid currentColor;outline-offset:-2px}
+.feedbar{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px}
+.feedbar .autoplay{margin:0}
+@media (max-width:720px){.ctoggle{padding:10px 14px}}
+@media (prefers-reduced-motion:reduce){.ctoggle::before{transition:none}}
 .vnote{display:block;margin-top:5px;color:var(--ink)}
 .reelpos{position:absolute;right:10px;top:10px;background:rgba(0,0,0,.78);color:#fff;font-size:13px;font-weight:600;padding:2px 8px;border-radius:4px;pointer-events:none;z-index:2}
 @media (max-width:720px){.vgroup{border-radius:0;border-left:0;border-right:0;margin:10px -14px}.gh{padding:12px 14px 0}.vgroup .vid figcaption{padding:7px 14px 10px}.vgroup .post{margin:0;padding:12px 14px}}
