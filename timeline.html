@@ -5,40 +5,40 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Asmongold, Hasan and Fuentes timeline</title>
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#eef2f4);--mute:light-dark(#5b6670,#9fb0ba);--panel:light-dark(#e3ecf0,#18262e);--rule:light-dark(#cfd8dd,#2a3a44);--red:light-dark(#e3120b,#ff5a4f);--slate:light-dark(#2e6f8e,#6fb3d4);--gold:light-dark(#9a6a00,#e2b443);--green:light-dark(#1d7a46,#5fcf8f);--gray:light-dark(#7b8790,#8c9aa3)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141a1f);--ink:light-dark(#16181d,#e9edf1);--mute:light-dark(#5b6270,#a2acb7);--panel:light-dark(#f5f6f8,#1b232a);--rule:light-dark(#dfe2e7,#2c3640);--red:light-dark(#e03e44,#e03e44);--slate:light-dark(#257de0,#338ced);--gold:light-dark(#d99a00,#cc9000);--link:light-dark(#1c64c4,#7db4f5);--green:light-dark(#1d7a46,#5fcf8f);--gray:light-dark(#7b8790,#8c9aa3)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-a{color:var(--slate)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:var(--link)}
 header,main,footer{max-width:1240px;margin:0 auto;padding:0 20px}
-.tab{display:inline-block;background:var(--red);color:#fff;font-weight:600;font-size:13px;padding:4px 10px;margin-top:20px}
-h1{font:600 clamp(30px,4.6vw,48px)/1.08 "Source Serif 4",Georgia,serif;margin:14px 0 8px;max-width:22ch}
+.tab{display:inline-block;background:var(--ink);color:var(--bg);font-weight:600;font-size:13px;padding:4px 10px;margin-top:20px}
+h1{font:600 clamp(30px,4.6vw,48px)/1.08 Georgia,"Times New Roman",serif;margin:14px 0 8px;max-width:22ch}
 .dek{color:var(--mute);max-width:68ch;margin:0 0 18px}
 .figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
 .fig{padding:12px 14px 12px 0}
-.fig b{display:block;font:600 40px/1 "Source Serif 4",Georgia,serif}
+.fig b{display:block;font:600 40px/1 Georgia,"Times New Roman",serif}
 .fig span{font-size:13px;color:var(--mute)}
 .fig i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:0}
 .chartbox{position:relative;margin-top:14px}
 svg{display:block;width:100%;height:clamp(300px,46vh,440px);touch-action:pan-y}
-svg text{font:12px Inter,system-ui,sans-serif;fill:var(--mute)}
+svg text{font:12px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:var(--mute)}
 .ctl{position:sticky;bottom:0;z-index:4;box-shadow:0 -1px 0 var(--rule);display:grid;grid-template-columns:auto auto minmax(0,1fr) auto auto;gap:10px;align-items:center;background:var(--panel);padding:12px 14px;margin-top:6px}
-.stamp{font:600 20px/1.1 "Source Serif 4",Georgia,serif;white-space:nowrap}
-.stamp small{display:block;font:500 12px Inter,sans-serif;color:var(--mute)}
-input[type=range]{width:100%;accent-color:var(--red);height:44px;margin:0}
-button{font:500 15px Inter,sans-serif;min-height:44px;padding:0 14px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+.stamp{font:600 20px/1.1 Georgia,"Times New Roman",serif;white-space:nowrap}
+.stamp small{display:block;font:500 12px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--mute)}
+input[type=range]{width:100%;accent-color:var(--link);height:44px;margin:0}
+button{font:500 15px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:44px;padding:0 14px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
 button.play{background:var(--ink);color:var(--bg)}
-button:focus-visible,input:focus-visible,label:focus-within{outline:3px solid var(--slate);outline-offset:2px}
+button:focus-visible,input:focus-visible,label:focus-within{outline:3px solid var(--link);outline-offset:2px}
 .filters{display:flex;flex-wrap:wrap;gap:8px 18px;margin:12px 0 0;font-size:14px;color:var(--mute)}
 .filters label{display:inline-flex;align-items:center;gap:6px;min-height:36px;cursor:pointer;color:var(--ink)}
 .filters input{width:18px;height:18px;accent-color:var(--slate)}
 .tip{position:absolute;z-index:5;max-width:300px;background:var(--bg);border:1px solid var(--ink);padding:10px 12px;font-size:14px;line-height:1.4;box-shadow:0 6px 18px rgb(0 0 0/.18);display:none}
 .tip .d{color:var(--mute);font-size:12px}
-h2{font:600 26px/1.15 "Source Serif 4",Georgia,serif;margin:36px 0 6px}
+h2{font:600 26px/1.15 Georgia,"Times New Roman",serif;margin:36px 0 6px}
 .cols{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:32px}
 @media(max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}.ctl{grid-template-columns:auto auto minmax(0,1fr)}.ctl .stamp{grid-column:1/-1;order:-1}.ctl button.nx{grid-column:auto}}
 .month{border-top:1px solid var(--rule);padding:10px 0}
-.month h3{margin:0 0 6px;font:600 15px Inter,sans-serif}
+.month h3{margin:0 0 6px;font:600 15px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .month h3 span{color:var(--mute);font-weight:400}
 .row{display:grid;grid-template-columns:14px minmax(0,1fr);gap:8px;padding:4px 0;font-size:15px}
 .row i{width:10px;height:10px;border-radius:50%;margin-top:7px}
@@ -57,8 +57,8 @@ summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weig
 #venn{height:clamp(300px,52vw,460px)}
 #venn circle{transition:r .45s ease,cx .45s ease,cy .45s ease,opacity .3s}
 #venn text{transition:transform .45s ease}
-#venn text.n{font:600 18px Inter,sans-serif;fill:var(--ink)}
-#venn text.nm{font:600 14px Inter,sans-serif}
+#venn text.n{font:600 18px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;fill:var(--ink)}
+#venn text.nm{font:600 14px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .seg{display:inline-flex;border:1px solid var(--ink);margin:6px 0 10px}
 .seg button{border:0;min-height:40px}
 .seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
@@ -73,7 +73,20 @@ footer{color:var(--mute);font-size:13px;padding-top:28px;padding-bottom:40px}
 </style>
 </head>
 <body>
-<div style="font:14px/1.4 system-ui,sans-serif;padding:10px 20px;border-bottom:1px solid #d9d9de;background:#f6f6f8;color:#1d1d1f"><a href="index.html" style="color:#1a62c7">← All pages</a> · This site summarizes what Asmongold (Zach), Hasan Piker, Nick Fuentes and others said in videos and posts. A claim marked “not checked” is an allegation by the person named, not an established fact. A claim counts as checked only where a cited public source backs it or contradicts it. Timestamps come from YouTube auto captions, so wording can be off; follow the links to hear the words yourself.</div>
+<style>
+.sct{--s-bg:#f5f6f8;--s-ink:#16181d;--s-mute:#5b6270;--s-line:#dfe2e7;--s-link:#1c64c4;font:14.5px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--s-bg);border-bottom:1px solid var(--s-line);color:var(--s-ink)}
+@media (prefers-color-scheme:dark){.sct{--s-bg:#1b232a;--s-ink:#e9edf1;--s-mute:#a2acb7;--s-line:#2c3640;--s-link:#7db4f5}}
+:root[data-theme=light] .sct{--s-bg:#f5f6f8;--s-ink:#16181d;--s-mute:#5b6270;--s-line:#dfe2e7;--s-link:#1c64c4}
+:root[data-theme=dark] .sct{--s-bg:#1b232a;--s-ink:#e9edf1;--s-mute:#a2acb7;--s-line:#2c3640;--s-link:#7db4f5}
+.sct .in{max-width:1240px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:8px 22px;flex-wrap:wrap}
+.sct .brand{font:700 17px/1.2 Georgia,"Times New Roman",serif;color:var(--s-ink);text-decoration:none;white-space:nowrap}
+.sct .brand i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-left:3px;vertical-align:2px}
+.sct nav{display:flex;gap:4px 16px;overflow-x:auto;scrollbar-width:none;max-width:100%}
+.sct nav a{color:var(--s-mute);text-decoration:none;white-space:nowrap;padding:6px 0;border-bottom:2px solid transparent;display:inline-flex;align-items:center;gap:6px}
+.sct nav a.here{color:var(--s-ink);font-weight:600;border-bottom-color:var(--s-ink)}
+.sct .dt{width:9px;height:9px;border-radius:50%;display:inline-block}
+.sct .nt{max-width:1240px;margin:0 auto;padding:0 20px 10px;color:var(--s-mute);font-size:13.5px}
+</style><div class="sct"><div class="in"><a class="brand" href="index.html">Stream Claims Tracker<i style="background:#e03e44"></i><i style="background:#257de0"></i><i style="background:#d99a00"></i></a><nav aria-label="Pages"><a href="index.html">Home</a><a href="hasan.html"><i class="dt" style="background:#e03e44"></i>Hasan Piker</a><a href="fuentes.html"><i class="dt" style="background:#257de0"></i>Nick Fuentes</a><a href="asmongold.html"><i class="dt" style="background:#d99a00"></i>Asmongold</a><a href="mentions.html">Mentions</a><a href="timeline.html" class="here" aria-current="page">Timeline</a><a href="timeline-hasan.html">Hasan&#x27;s side</a><a href="timeline-fuentes.html">Fuentes&#x27;s side</a></nav></div><div class="nt">This site summarizes what Asmongold (Zach), Hasan Piker, Nick Fuentes and others said in videos and posts. A claim marked “not checked” is an allegation by the person named, not an established fact. A claim counts as checked only where a cited public source backs it or contradicts it. Timestamps come from YouTube auto captions, so wording can be off; follow the links to hear the words yourself.</div></div>
 <header>
 <span class="tab">YouTube drama tracker</span>
 <h1 id="hed">Asmongold's videos about Hasan Piker, month by month</h1>
@@ -1271,6 +1284,138 @@ const CLAIMS = [
 },
 {
 "people": [
+"hasan",
+"fuentes"
+],
+"by": "Fuentes, on X",
+"text": "Hasan belongs in prison \"forever\"",
+"status": "unclear",
+"falseBy": [],
+"refs": "Hasan tracker 23",
+"d": "2026-05-24",
+"prec": "day"
+},
+{
+"people": [
+"hasan",
+"fuentes"
+],
+"by": "Fuentes, on X",
+"text": "Hasan is someone Trump could deport; he was born in New Jersey, so he is a US citizen",
+"status": "fails",
+"falseBy": [
+"fuentes"
+],
+"refs": "Hasan tracker 24",
+"d": "2026-07-06",
+"prec": "day"
+},
+{
+"people": [
+"hasan",
+"fuentes"
+],
+"by": "Fuentes, on X",
+"text": "Hasan has been \"rehabilitated despite his animal abuse and support for terrorism\"",
+"status": "unchecked",
+"falseBy": [],
+"refs": "Hasan tracker 25",
+"d": "2026-08-05",
+"prec": "day"
+},
+{
+"people": [
+"hasan",
+"fuentes"
+],
+"by": "Fuentes, on X, replying to Hasan",
+"text": "In 2021 Hasan was \"doing a podcast with a Zionist Jew\" whose wife served in the IDF",
+"status": "unclear",
+"falseBy": [],
+"refs": "Hasan tracker 26",
+"d": "2026-12-08",
+"prec": "day"
+},
+{
+"people": [
+"hasan",
+"asmongold"
+],
+"by": "Asmongold, on X, replying to Hasan",
+"text": "Hasan said Israeli settlers were valid military targets and that there are \"baby settlers\"",
+"status": "unchecked",
+"falseBy": [],
+"refs": "Hasan tracker 27",
+"d": "2026-08-10",
+"prec": "day"
+},
+{
+"people": [
+"hasan",
+"asmongold"
+],
+"by": "Asmongold, on X",
+"text": "Hasan only pretends to back a boycott because it isn't aimed at him",
+"status": "unclear",
+"falseBy": [],
+"refs": "Hasan tracker 28",
+"d": "2026-12-12",
+"prec": "day"
+},
+{
+"people": [
+"fuentes",
+"hasan"
+],
+"by": "Hasan, on X",
+"text": "Fuentes was at January 6 for the president who moved the US embassy to Jerusalem",
+"status": "holds",
+"falseBy": [],
+"refs": "Fuentes tracker 15",
+"d": "2026-12-08",
+"prec": "day"
+},
+{
+"people": [
+"asmongold",
+"hasan"
+],
+"by": "Hasan, on X",
+"text": "Asmongold calls smaller game characters' breasts a free speech issue but not the detention of Mahmoud Khalil",
+"status": "unclear",
+"falseBy": [],
+"refs": "Asmongold tracker 20",
+"d": "2025-03-12",
+"prec": "day"
+},
+{
+"people": [
+"asmongold",
+"hasan"
+],
+"by": "Hasan, on X",
+"text": "Asmongold was banned \"for advocating to murder migrant children\" and doubled down",
+"status": "holds",
+"falseBy": [],
+"refs": "Asmongold tracker 21",
+"d": "2026-08-10",
+"prec": "day"
+},
+{
+"people": [
+"asmongold",
+"hasan"
+],
+"by": "Hasan, on X",
+"text": "Asmongold turns talk about \"greedy oligarchs\" into \"racial resentment politics\"",
+"status": "unclear",
+"falseBy": [],
+"refs": "Asmongold tracker 22",
+"d": "2026-12-09",
+"prec": "day"
+},
+{
+"people": [
 "hasan"
 ],
 "by": "Zach agreed",
@@ -1426,8 +1571,8 @@ $("#filters").addEventListener("change", e => {
   t.checked ? set.add(k) : set.delete(k); render();
 });
 $("#key").innerHTML = '<span>Line and dots: videos whose title names the person</span>' +
-  '<span><i class="sw" style="background:var(--red)"></i>Claims logged that day, filled once any is backed or refuted by a source</span>' +
-  '<span><i class="sw" style="border:2px solid var(--red)"></i>Claims not checked yet</span>' +
+  '<span><i class="sw" style="background:var(--mute)"></i>Claims logged that day, in the colour of the person they are about, filled once any is backed or refuted by a source</span>' +
+  '<span><i class="sw" style="border:2px solid var(--mute)"></i>Claims not checked yet</span>' +
   '<span><i class="sw" style="background:var(--green)"></i>In the list: a point where the person was shown right</span>';
 
 const vis = () => VIDEOS.filter(v => on.people.has(v.p) && on.ch.has(v.ch));
@@ -1471,8 +1616,8 @@ function draw() {
     let n = 0, d = "M" + x(START) + "," + y(0);
     pv.forEach(v => { d += "H" + x(v.date); n++; d += "V" + y(n); dots.push({v, X:x(v.date), Y:y(n), c:p.color}); });
     d += "H" + cx;
-    s += '<path d="' + d + '" fill="none" stroke="' + p.color + '" stroke-width="2.5" stroke-linejoin="round"/>';
-    s += '<text x="' + Math.min(cx + 6, W - R - 4) + '" y="' + (y(n) - 6) + '" text-anchor="' + (cx + 60 > W - R ? 'end' : 'start') + '" style="fill:' + p.color + ';font-weight:600">' + esc(sn(p.id)) + ' ' + n + '</text>';
+    s += '<path d="' + d + '" fill="none" stroke="' + p.color + '" stroke-width="2" stroke-linejoin="round"/>';
+    s += '<text x="' + Math.min(cx + 6, W - R - 4) + '" y="' + (y(n) - 6) + '" text-anchor="' + (cx + 60 > W - R ? 'end' : 'start') + '" style="fill:var(--ink);font-weight:600">' + esc(sn(p.id)) + ' ' + n + '</text>';
   });
   dots.forEach((o, i) => s += '<circle data-v="' + i + '" cx="' + o.X + '" cy="' + o.Y + '" r="4.5" fill="var(--bg)" stroke="' + o.c + '" stroke-width="2" style="cursor:pointer"/><circle data-v="' + i + '" cx="' + o.X + '" cy="' + o.Y + '" r="12" fill="transparent" style="cursor:pointer"/>');
   // claims: one marker per day and person, with a count
@@ -1488,7 +1633,7 @@ function draw() {
     const col = pc(o.arr[0].about);
     const filled = o.arr.some(c => c.status === "holds" || c.status === "fails");
     s += '<rect data-c="' + i + '" x="' + (o.X - 5) + '" y="' + (o.Y - 5) + '" width="10" height="10" transform="rotate(45 ' + o.X + ' ' + o.Y + ')" fill="' + (filled ? col : "var(--bg)") + '" stroke="' + col + '" stroke-width="2" style="cursor:pointer"/>';
-    if (o.arr.length > 1) s += '<text x="' + (o.X - 10) + '" y="' + (o.Y + 4) + '" text-anchor="end" style="fill:' + col + ';font-weight:600">' + o.arr.length + '</text>';
+    if (o.arr.length > 1) s += '<text x="' + (o.X - 10) + '" y="' + (o.Y + 4) + '" text-anchor="end" style="fill:var(--mute);font-weight:600">' + o.arr.length + '</text>';
     s += '<rect data-c="' + i + '" x="' + (o.X - 30) + '" y="' + (o.Y - 12) + '" width="44" height="24" fill="transparent" style="cursor:pointer"/>';
   });
   // cursor
@@ -1525,7 +1670,7 @@ function figs() {
   const cut = dateOf(+slider.value), vids = vis().filter(v => v.date <= cut);
   const mStart = new Date(cut.getFullYear(), cut.getMonth(), 1);
   const cl = visC().filter(c => c.date <= cut && c.kind !== "right");
-  let h = PV.filter(p => on.people.has(p.id)).map(p => { const n = vids.filter(v => v.p === p.id).length; return '<div class="fig"><b style="color:' + p.color + '">' + n + '</b><span><i style="background:' + p.color + '"></i>' + (n === 1 ? 'video' : 'videos') + ' naming ' + esc(p.name) + '</span></div>'; }).join("");
+  let h = PV.filter(p => on.people.has(p.id)).map(p => { const n = vids.filter(v => v.p === p.id).length; return '<div class="fig"><b>' + n + '</b><span><i style="background:' + p.color + '"></i>' + (n === 1 ? 'video' : 'videos') + ' naming ' + esc(p.name) + '</span></div>'; }).join("");
   h += '<div class="fig"><b>' + vids.filter(v => v.date >= mStart).length + '</b><span>videos so far in ' + MON[cut.getMonth()] + ' ' + cut.getFullYear() + '</span></div>';
   h += '<div class="fig"><b>' + cl.length + '</b><span>' + (cl.length === 1 ? 'claim' : 'claims') + ' logged, ' + cl.filter(c => c.status === "holds").length + ' backed by a source</span></div>';
   $("#figs").innerHTML = h;
@@ -1565,9 +1710,9 @@ const vmax = Math.max(1, ...VID.map(id => tot(counted(lastData, "all"), id)));
 const vs = $("#venn"), NS = "http://www.w3.org/2000/svg";
 const mk = (tag, at) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); vs.appendChild(e); return e; };
 const VC = {}, VN = {}, VL = {};
-VID.forEach(id => VC[id] = mk("circle", {fill:pc(id), "fill-opacity":".16", stroke:pc(id), "stroke-width":"2.5"}));
+VID.forEach(id => VC[id] = mk("circle", {fill:pc(id), "fill-opacity":".16", stroke:pc(id), "stroke-width":"2"}));
 REG.forEach(r => VL[rkey(r)] = mk("text", {class:"n", "text-anchor":"middle", x:0, y:0}));
-VID.forEach(id => VN[id] = mk("text", {class:"nm", "text-anchor":"middle", x:0, y:0, style:"fill:" + pc(id)}));
+VID.forEach(id => VN[id] = mk("text", {class:"nm", "text-anchor":"middle", x:0, y:0, style:"fill:var(--ink)"}));
 const mv = (e, X, Y) => e.style.transform = "translate(" + X.toFixed(1) + "px," + Y.toFixed(1) + "px)";
 
 function venn() {
@@ -1597,7 +1742,7 @@ function venn() {
   });
   $("#regions").innerHTML = REG.map(ids => {
     const list = rows.filter(o => rkey(o.ids) === rkey(ids));
-    return '<li' + (list.length ? '' : ' class="z"') + '><details><summary>' + esc(rname(ids)) + '</summary>' + list.map(o => '<div class="row"><i class="dm" style="background:' + (o.c.status === "fails" ? "var(--red)" : "var(--gray)") + '"></i><div>' + esc(o.c.text) + '<div class="m">' + fmt(o.c.date) + (o.c.prec === "month" ? ' (month only)' : o.c.prec === "video" ? ' (video date)' : '') + ' · ' + esc(STATUS[o.c.status] || o.c.status) + '</div></div></div>').join("") + '</details><b>' + list.length + '</b></li>';
+    return '<li' + (list.length ? '' : ' class="z"') + '><details><summary>' + esc(rname(ids)) + '</summary>' + list.map(o => '<div class="row"><i class="dm" style="background:' + (o.c.status === "fails" ? "var(--ink)" : "var(--gray)") + '"></i><div>' + esc(o.c.text) + '<div class="m">' + fmt(o.c.date) + (o.c.prec === "month" ? ' (month only)' : o.c.prec === "video" ? ' (video date)' : '') + ' · ' + esc(STATUS[o.c.status] || o.c.status) + '</div></div></div>').join("") + '</details><b>' + list.length + '</b></li>';
   }).join("");
   const early = rows.filter(o => o.c.date < START).length, vd = rows.filter(o => o.c.prec === "video").length;
   $("#vcap").textContent = rows.length + (rows.length === 1 ? " claim" : " claims") + (mode === "all" ? " logged" : " shown false by a source") + " by " + fmt(cut) + "." +
