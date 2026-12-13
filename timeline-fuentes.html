@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nick Fuentes's videos about the other two, timeline</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#eef2f4);--mute:light-dark(#5b6670,#9fb0ba);--panel:light-dark(#e3ecf0,#18262e);--rule:light-dark(#cfd8dd,#2a3a44);--red:light-dark(#e3120b,#ff5a4f);--slate:light-dark(#2e6f8e,#6fb3d4);--gold:light-dark(#9a6a00,#e2b443);--green:light-dark(#1d7a46,#5fcf8f);--gray:light-dark(#7b8790,#8c9aa3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--slate)}
+header,main,footer{max-width:1240px;margin:0 auto;padding:0 20px}
+.tab{display:inline-block;background:var(--red);color:#fff;font-weight:600;font-size:13px;padding:4px 10px;margin-top:20px}
+h1{font:600 clamp(30px,4.6vw,48px)/1.08 "Source Serif 4",Georgia,serif;margin:14px 0 8px;max-width:22ch}
+.dek{color:var(--mute);max-width:68ch;margin:0 0 18px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;border-top:2px solid var(--ink);border-bottom:1px solid var(--rule)}
+.fig{padding:12px 14px 12px 0}
+.fig b{display:block;font:600 40px/1 "Source Serif 4",Georgia,serif}
+.fig span{font-size:13px;color:var(--mute)}
+.fig i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:0}
+.chartbox{position:relative;margin-top:14px}
+svg{display:block;width:100%;height:clamp(300px,46vh,440px);touch-action:pan-y}
+svg text{font:12px Inter,system-ui,sans-serif;fill:var(--mute)}
+.ctl{position:sticky;bottom:0;z-index:4;box-shadow:0 -1px 0 var(--rule);display:grid;grid-template-columns:auto auto minmax(0,1fr) auto auto;gap:10px;align-items:center;background:var(--panel);padding:12px 14px;margin-top:6px}
+.stamp{font:600 20px/1.1 "Source Serif 4",Georgia,serif;white-space:nowrap}
+.stamp small{display:block;font:500 12px Inter,sans-serif;color:var(--mute)}
+input[type=range]{width:100%;accent-color:var(--red);height:44px;margin:0}
+button{font:500 15px Inter,sans-serif;min-height:44px;padding:0 14px;border:1px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+button.play{background:var(--ink);color:var(--bg)}
+button:focus-visible,input:focus-visible,label:focus-within{outline:3px solid var(--slate);outline-offset:2px}
+.filters{display:flex;flex-wrap:wrap;gap:8px 18px;margin:12px 0 0;font-size:14px;color:var(--mute)}
+.filters label{display:inline-flex;align-items:center;gap:6px;min-height:36px;cursor:pointer;color:var(--ink)}
+.filters input{width:18px;height:18px;accent-color:var(--slate)}
+.tip{position:absolute;z-index:5;max-width:300px;background:var(--bg);border:1px solid var(--ink);padding:10px 12px;font-size:14px;line-height:1.4;box-shadow:0 6px 18px rgb(0 0 0/.18);display:none}
+.tip .d{color:var(--mute);font-size:12px}
+h2{font:600 26px/1.15 "Source Serif 4",Georgia,serif;margin:36px 0 6px}
+.cols{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:32px}
+@media(max-width:820px){.cols{grid-template-columns:minmax(0,1fr)}.ctl{grid-template-columns:auto auto minmax(0,1fr)}.ctl .stamp{grid-column:1/-1;order:-1}.ctl button.nx{grid-column:auto}}
+.month{border-top:1px solid var(--rule);padding:10px 0}
+.month h3{margin:0 0 6px;font:600 15px Inter,sans-serif}
+.month h3 span{color:var(--mute);font-weight:400}
+.row{display:grid;grid-template-columns:14px minmax(0,1fr);gap:8px;padding:4px 0;font-size:15px}
+.row i{width:10px;height:10px;border-radius:50%;margin-top:7px}
+.row i.dm{border-radius:0;transform:rotate(45deg)}
+.row .m{color:var(--mute);font-size:13px}
+.empty{color:var(--mute);padding:10px 0}
+.key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--mute);margin-top:8px}
+.key span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:11px;height:11px;transform:rotate(45deg);display:inline-block}
+.panel{background:var(--panel);padding:14px 16px}
+.panel p{margin:0 0 8px}
+details{margin-top:12px;font-size:14px}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:500}
+.venn{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:24px;align-items:start}
+@media(max-width:820px){.venn{grid-template-columns:minmax(0,1fr)}}
+#venn{height:clamp(300px,52vw,460px)}
+#venn circle{transition:r .45s ease,cx .45s ease,cy .45s ease,opacity .3s}
+#venn text{transition:transform .45s ease}
+#venn text.n{font:600 18px Inter,sans-serif;fill:var(--ink)}
+#venn text.nm{font:600 14px Inter,sans-serif}
+.seg{display:inline-flex;border:1px solid var(--ink);margin:6px 0 10px}
+.seg button{border:0;min-height:40px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.regions{list-style:none;margin:0;padding:0}
+.regions li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:start;border-top:1px solid var(--rule);padding:8px 0;font-size:15px}
+.regions li b{font-variant-numeric:tabular-nums;line-height:44px}
+.regions summary{min-height:44px}
+.regions li.z{color:var(--mute)}
+.cap{font-size:13px;color:var(--mute);margin:8px 0 0}
+footer{color:var(--mute);font-size:13px;padding-top:28px;padding-bottom:40px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div style="font:14px/1.4 system-ui,sans-serif;padding:10px 20px;border-bottom:1px solid #d9d9de;background:#f6f6f8;color:#1d1d1f"><a href="index.html" style="color:#1a62c7">← All pages</a> · This site summarizes what Asmongold (Zach), Hasan Piker, Nick Fuentes and others said in videos and posts. A claim marked “not checked” is an allegation by the person named, not an established fact. A claim counts as checked only where a cited public source backs it or contradicts it. Timestamps come from YouTube auto captions, so wording can be off; follow the links to hear the words yourself.</div>
+<header>
+<span class="tab">YouTube drama tracker</span>
+<h1 id="hed"></h1>
+<p class="dek" id="dek"></p>
+</header>
+<main>
+<div class="figs" id="figs"></div>
+<div class="chartbox" id="box">
+<svg id="chart" role="img" aria-label="Running count of videos per person over time"></svg>
+<div class="tip" id="tip" role="tooltip"></div>
+</div>
+<div class="ctl">
+<button id="prev" type="button" aria-label="Back to the 1st of the previous month">&lsaquo; Month</button>
+<button id="play" class="play" type="button">Play</button>
+<input id="slider" type="range" min="0" step="1" list="firsts" aria-label="Show everything up to this date">
+<button id="next" class="nx" type="button" aria-label="Forward to the 1st of the next month">Month &rsaquo;</button>
+<div class="stamp" id="stamp"></div>
+</div>
+<datalist id="firsts"></datalist>
+<div class="filters" id="filters"></div>
+<div class="key" id="key"></div>
+
+<section>
+<h2 id="vhed"></h2>
+<p class="dek" style="margin:0" id="vdek"></p>
+<div class="seg" role="group" aria-label="Which claims to count">
+<button type="button" id="mAll" aria-pressed="true">All claims logged</button>
+<button type="button" id="mFalse" aria-pressed="false">Shown false by a source</button>
+</div>
+<div class="venn">
+<svg id="venn" role="img" aria-label="Venn diagram of claims per person"></svg>
+<div>
+<ul class="regions" id="regions"></ul>
+<p class="cap" id="vcap"></p>
+</div>
+</div>
+<details>
+<summary>What counts as a claim here</summary>
+<p id="vwhat"></p>
+<p>"All claims logged" counts every claim, checked or not, so most of it is still only what was said on stream. "Shown false by a source" counts only claims where a cited source shows that person's statement was untrue.</p>
+<p>Dates: the day the claim was made where the source gives it, or the 1st of the month when only the month is known. Claims from a video are placed on the video's date. Claims from before the chart starts count from the start.</p>
+</details>
+<p class="cap" id="undated"></p>
+</section>
+
+<div class="cols">
+<section>
+<h2 id="listhed">What happened up to this date</h2>
+<div id="list"></div>
+</section>
+<section>
+<h2>Where this comes from</h2>
+<div class="panel">
+<p id="vsrc"></p>
+<p>Claims: rows from the three claims trackers, counted once each. A claim from a video is placed on the video's date; others on the date or month the source gives. A claim marked "not checked" is only what was said on stream.</p>
+<p id="srcs"></p>
+</div>
+<details>
+<summary>How to add channels, people or claims</summary>
+<p>All the data sits in four lists at the top of the page script: PEOPLE, CHANNELS, VIDEOS and CLAIMS. A new person needs one PEOPLE row (name and colour). A new channel needs one CHANNELS row with its owner, and its videos go in VIDEOS with that channel's handle. The chart, filters, counts and month list pick them up on their own.</p>
+</details>
+</section>
+</div>
+</main>
+<footer id="foot"></footer>
+<script>
+{
+/* ---- data: add rows here ---- */
+const PEOPLE = [{"id": "hasan", "name": "Hasan Piker", "short": "Hasan", "color": "var(--red)"}, {"id": "fuentes", "name": "Nick Fuentes", "short": "Fuentes", "color": "var(--slate)"}, {"id": "asmongold", "name": "Asmongold", "color": "var(--gold)"}];
+const CHANNELS = [{"handle": "Rumble: Nicholas J. Fuentes", "name": "Nicholas J. Fuentes on Rumble", "owner": "fuentes"}];
+const VIDEOS = [];
+const CLAIMS = [{"people": ["hasan"], "by": "Fuentes, in a post Zach reads", "text": "Hasan opposes paid foreign influence while speaking at an event a foreign government paid for", "status": "unchecked", "falseBy": [], "refs": "Hasan tracker 22, Fuentes tracker 11", "vid": "BQhnPEVjh9Y", "vtitle": "Hasan thought I'd take the bait..", "time": "14:16", "sec": 856, "d": "2026-12-09", "prec": "video"}, {"people": ["fuentes"], "by": "Fuentes", "text": "Fuentes said Jeffrey Epstein was \"not a pedophile\"; Epstein's known victims included teenagers", "status": "fails", "falseBy": ["fuentes"], "refs": "Fuentes tracker 4", "d": "2026-01-01", "prec": "month"}, {"people": ["fuentes"], "by": "Fuentes", "text": "Fuentes said COVID-19 vaccines are \"gene therapy\" that changes your DNA", "status": "fails", "falseBy": ["fuentes"], "refs": "Fuentes tracker 5", "d": null, "prec": null, "year": "2021"}, {"people": ["fuentes"], "by": "Fuentes", "text": "Fuentes's claims about casualty numbers and Russia's motives in the Ukraine war", "status": "fails", "falseBy": ["fuentes"], "refs": "Fuentes tracker 6", "d": "2022-02-01", "prec": "month"}, {"people": ["asmongold", "hasan"], "by": "Fuentes, on Asmongold's Twitch stream", "text": "Fuentes said Asmongold is honest and not \"extremely\" right-wing, and called Hasan a \"psycho leftist\"", "status": "unclear", "falseBy": [], "refs": "Fuentes tracker 7", "d": "2025-11-19", "prec": "day"}, {"people": ["fuentes"], "by": "Fuentes (likely)", "text": "The left wants Fuentes and other Israel-critical influencers dead, silenced, debanked and deplatformed", "status": "unclear", "falseBy": [], "refs": "Fuentes tracker 10", "vid": "ClR5gpdOYpc", "vtitle": "Nick Fuentes is going viral after this", "time": "1:11", "sec": 71, "d": "2026-04-30", "prec": "video"}];
+const STATUS = {unchecked:"Alleged, not checked",holds:"Checked: claim holds",fails:"Checked: claim fails, shown false",unclear:"Unclear",right:"Shown to be right"};
+const SOURCES = [{"name": "Hasan claims tracker", "url": "hasan.html"}, {"name": "Fuentes claims tracker", "url": "fuentes.html"}, {"name": "Asmongold claims tracker", "url": "asmongold.html"}];
+/* ---- end data ---- */
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const pd = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y, m-1, d); };
+const MS = 864e5;
+const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const fmt = d => MON[d.getMonth()] + " " + d.getDate() + ", " + d.getFullYear();
+const pc = id => (PEOPLE.find(p => p.id === id) || {color:"var(--gray)"}).color;
+const pn = id => (PEOPLE.find(p => p.id === id) || {name:id}).name;
+const sn = id => { const p = PEOPLE.find(p => p.id === id); return p ? (p.short || p.name.split(" ")[0]) : id; };
+const chName = h => (CHANNELS.find(c => c.handle === h) || {name:h}).name;
+const vurl = (id, t) => "https://www.youtube.com/watch?v=" + encodeURIComponent(id) + (t ? "&t=" + t : "");
+const VU = v => v.url || vurl(v.id);
+const CFG = {"hed": "Nick Fuentes's videos about Asmongold and Hasan Piker: waiting on the channel listing", "dek": "Uploads on Nick Fuentes's Rumble channel whose title or description names Asmongold or Hasan Piker, plus the claims Nick Fuentes made about them as logged in the trackers. Drag the date to replay how it built up.", "keyline": "Line and dots: videos whose title or description names the person", "vAll": "Claims Fuentes made, by who they are about,", "vFalse": "Claims by Fuentes shown false", "vdek": "Each circle's area grows with the claims Nick Fuentes made about that person, up to the date on the slider. Fuentes's own circle holds claims about himself or about no one of the three.", "vwhat": "A claim here is a tracker row whose speaker is Nick Fuentes. The trackers were built from Asmongold's videos, so these are Fuentes's words as Asmongold played or quoted them, not a search of Fuentes's own uploads. Each claim sits in the circle of the person it is about; a row the tracker marks as disputed keeps that label. Points shown right are left out.", "vsrc": "Videos: a search of every upload on the channels above (titles and descriptions), run on a home PC. Videos that only name the person on screen or out loud are not here. Matches on a bare \"Zach\" or \"Zack\" are left out because they could be someone else.", "foot": "Data as of Dec 13, 2026. 0 videos from 1 channel; 6 claims by Nick Fuentes from the trackers. Titles are shown as posted."};
+
+VIDEOS.forEach(v => v.date = pd(v.d));
+const PPL = PEOPLE.filter(p => VIDEOS.some(v => v.p === p.id) || CLAIMS.some(c => c.people.includes(p.id)));
+const PV = PPL.filter(p => VIDEOS.some(v => v.p === p.id));
+CLAIMS.forEach(c => { c.date = c.d ? pd(c.d) : null; c.about = c.people[0]; });
+const DATED = CLAIMS.filter(c => c.date);
+const allDates = VIDEOS.map(v => v.date);
+const first = allDates.length ? new Date(Math.min(...allDates)) : new Date(Math.min(...DATED.map(c => c.date), +new Date(2025, 0, 1)));
+const START = new Date(first.getFullYear(), first.getMonth(), 1);
+const now = new Date(); const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+const lastData = new Date(Math.max(...allDates, ...DATED.map(c => c.date), today));
+const END = new Date(lastData.getFullYear(), lastData.getMonth() + 1, 1);
+const dayOf = d => Math.round((d - START) / MS);
+const dateOf = n => new Date(START.getFullYear(), START.getMonth(), START.getDate() + n);
+
+const firsts = [];
+for (let d = new Date(START); d <= END; d = new Date(d.getFullYear(), d.getMonth() + 1, 1)) firsts.push(d);
+
+const slider = $("#slider");
+slider.max = dayOf(lastData);
+slider.value = Math.min(dayOf(today), +slider.max);
+$("#firsts").innerHTML = firsts.map(d => '<option value="' + dayOf(d) + '"></option>').join("");
+
+const on = {people:new Set(PPL.map(p => p.id)), ch:new Set(CHANNELS.map(c => c.handle))};
+$("#filters").innerHTML =
+  '<span>People:</span>' + PPL.map(p => '<label><input type="checkbox" data-p="' + esc(p.id) + '" checked><i style="width:10px;height:10px;border-radius:50%;background:' + p.color + '"></i>' + esc(p.name) + '</label>').join("") +
+  '<span style="margin-left:8px">Channels:</span>' + CHANNELS.map(c => '<label><input type="checkbox" data-c="' + esc(c.handle) + '" checked>' + esc(c.name) + '</label>').join("");
+$("#filters").addEventListener("change", e => {
+  const t = e.target, set = t.dataset.p ? on.people : on.ch, k = t.dataset.p || t.dataset.c;
+  t.checked ? set.add(k) : set.delete(k); render();
+});
+$("#key").innerHTML = '<span>' + esc(CFG.keyline) + '</span>' +
+  '<span><i class="sw" style="background:var(--red)"></i>Claims logged that day, filled once any is backed or refuted by a source</span>' +
+  '<span><i class="sw" style="border:2px solid var(--red)"></i>Claims not checked yet</span>' +
+  '<span><i class="sw" style="background:var(--green)"></i>In the list: a point where the person was shown right</span>';
+
+const vis = () => VIDEOS.filter(v => on.people.has(v.p) && on.ch.has(v.ch));
+const visC = () => DATED.filter(c => c.people.some(p => on.people.has(p)));
+
+const svg = $("#chart"), tip = $("#tip"), box = $("#box");
+let pinned = null;
+
+function draw() {
+  const W = svg.clientWidth, H = svg.clientHeight;
+  if (!W) return;
+  const cut = dateOf(+slider.value);
+  const L = 36, R = 14, T = 40, B = 38, iw = W - L - R, ih = H - T - B;
+  const x = d => L + (d - START) / (END - START) * iw;
+  const vids = vis(), cl = visC();
+  const maxN = Math.max(4, ...PV.map(p => vids.filter(v => v.p === p.id).length));
+  const y = n => T + ih - n / maxN * ih;
+  let s = "";
+  // y grid
+  const ystep = maxN > 40 ? 10 : maxN > 16 ? 5 : 2;
+  for (let n = 0; n <= maxN; n += ystep) s += '<line x1="' + L + '" x2="' + (W - R) + '" y1="' + y(n) + '" y2="' + y(n) + '" stroke="var(--rule)" stroke-width="1"/><text x="' + (L - 6) + '" y="' + (y(n) + 4) + '" text-anchor="end">' + n + '</text>';
+  // month ticks on the 1st, labels spaced by width
+  const px = iw / firsts.length;
+  const every = [1,2,3,6,12].find(k => px * k >= 58) || 12;
+  firsts.forEach(d => {
+    const X = x(d), jan = d.getMonth() === 0;
+    s += '<line x1="' + X + '" x2="' + X + '" y1="' + (T + ih) + '" y2="' + (T + ih + (jan ? 9 : 5)) + '" stroke="var(--mute)"/>';
+    if (jan) s += '<line x1="' + X + '" x2="' + X + '" y1="' + T + '" y2="' + (T + ih) + '" stroke="var(--rule)" stroke-dasharray="2 4"/>';
+    if (d.getMonth() % every === 0 && X < W - R - 20) s += '<text x="' + X + '" y="' + (T + ih + 24) + '" text-anchor="middle"' + (jan ? ' style="font-weight:600;fill:var(--ink)"' : '') + '>' + (jan ? d.getFullYear() : MON[d.getMonth()]) + '</text>';
+  });
+  // future shade
+  const cx = x(new Date(+cut + MS));
+  s += '<rect x="' + cx + '" y="' + (T - 30) + '" width="' + Math.max(0, W - R - cx) + '" height="' + (ih + 30) + '" fill="var(--panel)" opacity=".6"/>';
+  // claims lane
+  s += '<text x="' + L + '" y="' + (T - 22) + '">Claims</text>';
+  const dots = [];
+  // lines
+  PV.forEach(p => {
+    if (!on.people.has(p.id)) return;
+    const pv = vids.filter(v => v.p === p.id && v.date <= cut).sort((a, b) => a.date - b.date);
+    let n = 0, d = "M" + x(START) + "," + y(0);
+    pv.forEach(v => { d += "H" + x(v.date); n++; d += "V" + y(n); dots.push({v, X:x(v.date), Y:y(n), c:p.color}); });
+    d += "H" + cx;
+    s += '<path d="' + d + '" fill="none" stroke="' + p.color + '" stroke-width="2.5" stroke-linejoin="round"/>';
+    s += '<text x="' + Math.min(cx + 6, W - R - 4) + '" y="' + (y(n) - 6) + '" text-anchor="' + (cx + 60 > W - R ? 'end' : 'start') + '" style="fill:' + p.color + ';font-weight:600">' + esc(sn(p.id)) + ' ' + n + '</text>';
+  });
+  dots.forEach((o, i) => s += '<circle data-v="' + i + '" cx="' + o.X + '" cy="' + o.Y + '" r="4.5" fill="var(--bg)" stroke="' + o.c + '" stroke-width="2" style="cursor:pointer"/><circle data-v="' + i + '" cx="' + o.X + '" cy="' + o.Y + '" r="12" fill="transparent" style="cursor:pointer"/>');
+  // claims: one marker per day and person, with a count
+  const groups = new Map();
+  cl.filter(c => c.date <= cut && c.date >= START).forEach(c => { const k = c.d + "|" + c.about; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(c); });
+  const cms = [];
+  let gi = 0;
+  for (const [k, arr] of groups) {
+    const X = x(arr[0].date) + (gi % 2 ? 0 : 0), Y = T - 12 - (cms.filter(o => Math.abs(o.X - x(arr[0].date)) < 14).length * 14);
+    cms.push({arr, X:x(arr[0].date), Y}); gi++;
+  }
+  cms.forEach((o, i) => {
+    const col = pc(o.arr[0].about);
+    const filled = o.arr.some(c => c.status === "holds" || c.status === "fails");
+    s += '<rect data-c="' + i + '" x="' + (o.X - 5) + '" y="' + (o.Y - 5) + '" width="10" height="10" transform="rotate(45 ' + o.X + ' ' + o.Y + ')" fill="' + (filled ? col : "var(--bg)") + '" stroke="' + col + '" stroke-width="2" style="cursor:pointer"/>';
+    if (o.arr.length > 1) s += '<text x="' + (o.X - 10) + '" y="' + (o.Y + 4) + '" text-anchor="end" style="fill:' + col + ';font-weight:600">' + o.arr.length + '</text>';
+    s += '<rect data-c="' + i + '" x="' + (o.X - 30) + '" y="' + (o.Y - 12) + '" width="44" height="24" fill="transparent" style="cursor:pointer"/>';
+  });
+  // cursor
+  s += '<line x1="' + cx + '" x2="' + cx + '" y1="' + (T - 30) + '" y2="' + (T + ih) + '" stroke="var(--ink)" stroke-width="1.5"/>';
+  svg.innerHTML = s;
+  svg._dots = dots; svg._cms = cms;
+}
+
+function showTip(html, X, Y) {
+  tip.innerHTML = html; tip.style.display = "block";
+  const bw = box.clientWidth, tw = tip.offsetWidth;
+  tip.style.left = Math.max(0, Math.min(X - tw / 2, bw - tw)) + "px";
+  tip.style.top = (Y + 16) + "px";
+}
+function hideTip() { tip.style.display = "none"; pinned = null; }
+function tipFor(t) {
+  if (t.dataset.v != null) {
+    const o = svg._dots[+t.dataset.v], v = o.v;
+    return ['<div class="d">' + fmt(v.date) + ' · ' + esc(chName(v.ch)) + ' · about ' + esc(pn(v.p)) + '</div><a href="' + esc(VU(v)) + '" target="_blank" rel="noopener">' + esc(v.t) + '</a>', o.X, o.Y];
+  }
+  if (t.dataset.c != null) {
+    const o = svg._cms[+t.dataset.c], a = o.arr, c0 = a[0];
+    return ['<div class="d">' + fmt(c0.date) + ' · ' + a.length + (a.length === 1 ? ' row' : ' rows') + ' about ' + esc(pn(c0.about)) + (c0.vid ? ', from <a href="' + esc(vurl(c0.vid)) + '" target="_blank" rel="noopener">' + esc(c0.vtitle) + '</a>' : '') + '</div>' +
+      a.slice(0, 8).map(c => '<div style="margin-top:6px">' + esc(c.text) + '<div class="d">' + esc(STATUS[c.status] || c.status) + ' · ' + esc(c.by) + (c.time ? ' · <a href="' + esc(vurl(c.vid, c.sec)) + '" target="_blank" rel="noopener">at ' + esc(c.time) + '</a>' : '') + '</div></div>').join("") +
+      (a.length > 8 ? '<div class="d" style="margin-top:6px">' + (a.length - 8) + ' more in the list below</div>' : ''), o.X, o.Y];
+  }
+}
+svg.addEventListener("pointerover", e => { if (pinned) return; const r = tipFor(e.target); if (r) showTip(...r); });
+svg.addEventListener("pointerout", e => { if (!pinned && (e.target.dataset.v != null || e.target.dataset.c != null)) tip.style.display = "none"; });
+svg.addEventListener("click", e => { const r = tipFor(e.target); if (r) { pinned = e.target; showTip(...r); } else hideTip(); });
+document.addEventListener("keydown", e => { if (e.key === "Escape") hideTip(); });
+
+function figs() {
+  const cut = dateOf(+slider.value), vids = vis().filter(v => v.date <= cut);
+  const mStart = new Date(cut.getFullYear(), cut.getMonth(), 1);
+  const cl = visC().filter(c => c.date <= cut && c.kind !== "right");
+  let h = PV.filter(p => on.people.has(p.id)).map(p => { const n = vids.filter(v => v.p === p.id).length; return '<div class="fig"><b style="color:' + p.color + '">' + n + '</b><span><i style="background:' + p.color + '"></i>' + (n === 1 ? 'video' : 'videos') + ' naming ' + esc(p.name) + '</span></div>'; }).join("");
+  h += '<div class="fig"><b>' + vids.filter(v => v.date >= mStart).length + '</b><span>videos so far in ' + MON[cut.getMonth()] + ' ' + cut.getFullYear() + '</span></div>';
+  h += '<div class="fig"><b>' + cl.length + '</b><span>' + (cl.length === 1 ? 'claim' : 'claims') + ' logged, ' + cl.filter(c => c.status === "holds").length + ' backed by a source</span></div>';
+  $("#figs").innerHTML = h;
+}
+
+function list() {
+  const cut = dateOf(+slider.value);
+  const items = vis().filter(v => v.date <= cut).map(v => ({date:v.date, k:"v", v}))
+    .concat(visC().filter(c => c.date <= cut).map(c => ({date:c.date, k:"c", c})))
+    .sort((a, b) => b.date - a.date || (a.k > b.k ? 1 : -1));
+  const groups = new Map();
+  items.forEach(it => { const k = it.date.getFullYear() * 12 + it.date.getMonth(); if (!groups.has(k)) groups.set(k, []); groups.get(k).push(it); });
+  let h = "", n = 0;
+  for (const [k, arr] of groups) {
+    if (n++ >= 8) { h += '<p class="empty">Earlier months are on the chart. Drag the date back to list them.</p>'; break; }
+    const d = new Date(Math.floor(k / 12), k % 12, 1);
+    h += '<div class="month"><h3>' + fmt(d) + ' <span>· ' + arr.length + (arr.length === 1 ? ' item' : ' items') + '</span></h3>' + arr.map(it => it.k === "v"
+      ? '<div class="row"><i style="background:' + pc(it.v.p) + '"></i><div><a href="' + esc(VU(it.v)) + '" target="_blank" rel="noopener">' + esc(it.v.t) + '</a><div class="m">' + fmt(it.v.date) + ' · ' + esc(chName(it.v.ch)) + '</div></div></div>'
+      : '<div class="row"><i class="dm" style="background:' + (it.c.kind === "right" ? "var(--green)" : pc(it.c.about)) + '"></i><div>' + esc(it.c.text) + '<div class="m">' + esc(STATUS[it.c.status] || it.c.status) + ' · ' + esc(it.c.by) + (it.c.time ? ' at ' + esc(it.c.time) : '') + (it.c.prec === "month" ? ' · month only' : it.c.prec === "video" ? ' · dated by the video' : '') + ' · ' + esc(it.c.refs) + '</div></div></div>'
+    ).join("") + '</div>';
+  }
+  $("#list").innerHTML = h || '<p class="empty">Nothing yet by this date.</p>';
+  $("#listhed").textContent = "Up to " + fmt(cut) + ", newest first";
+}
+
+/* ---- Venn of claims ---- */
+const VID = ["hasan","fuentes","asmongold"].filter(id => PEOPLE.some(p => p.id === id));
+const ANG = {hasan:-150, fuentes:-30, asmongold:90};
+const REG = [["hasan"],["fuentes"],["asmongold"],["hasan","asmongold"],["asmongold","fuentes"],["hasan","fuentes"],["hasan","fuentes","asmongold"]].filter(r => r.every(id => VID.includes(id)));
+const rkey = ids => VID.filter(id => ids.includes(id)).join("+");
+const rname = ids => ids.length === 3 ? "All three" : ids.length === 2 ? ids.map(sn).join(" and ") : sn(ids[0]) + " only";
+let mode = "all";
+const counted = (cut, m) => DATED.filter(c => c.kind !== "right" && c.date <= cut && (m === "all" || c.falseBy.length))
+  .map(c => ({c, ids:(m === "all" ? c.people : c.falseBy).filter(id => VID.includes(id))})).filter(o => o.ids.length);
+const tot = (rows, id) => rows.filter(o => o.ids.includes(id)).length;
+const vmax = Math.max(1, ...VID.map(id => tot(counted(lastData, "all"), id)));
+const vs = $("#venn"), NS = "http://www.w3.org/2000/svg";
+const mk = (tag, at) => { const e = document.createElementNS(NS, tag); for (const k in at) e.setAttribute(k, at[k]); vs.appendChild(e); return e; };
+const VC = {}, VN = {}, VL = {};
+VID.forEach(id => VC[id] = mk("circle", {fill:pc(id), "fill-opacity":".16", stroke:pc(id), "stroke-width":"2.5"}));
+REG.forEach(r => VL[rkey(r)] = mk("text", {class:"n", "text-anchor":"middle", x:0, y:0}));
+VID.forEach(id => VN[id] = mk("text", {class:"nm", "text-anchor":"middle", x:0, y:0, style:"fill:" + pc(id)}));
+const mv = (e, X, Y) => e.style.transform = "translate(" + X.toFixed(1) + "px," + Y.toFixed(1) + "px)";
+
+function venn() {
+  const W = vs.clientWidth, H = vs.clientHeight;
+  if (!W) return;
+  const cut = dateOf(+slider.value), rows = counted(cut, mode);
+  const R = Math.min(W, H) * 0.26, k = R / Math.sqrt(vmax), mx = W / 2, my = H * 0.44;
+  const pos = {};
+  VID.forEach(id => {
+    const n = tot(rows, id), r = n ? k * Math.sqrt(n) : 0, a = ANG[id] * Math.PI / 180, d = r ? r * 0.62 : R * 0.3;
+    const X = mx + Math.cos(a) * d, Y = my + Math.sin(a) * d;
+    pos[id] = {X, Y, r, a, n};
+    const c = VC[id];
+    c.style.cx = X + "px"; c.style.cy = Y + "px"; c.style.r = Math.max(r, 7) + "px";
+    c.setAttribute("stroke-dasharray", n ? "" : "3 3"); c.style.opacity = n ? 1 : .55;
+    VN[id].textContent = pn(id) + " " + n;
+    mv(VN[id], X, ANG[id] > 0 ? Y + Math.max(r, 7) + 20 : Y - Math.max(r, 7) - 9);
+  });
+  REG.forEach(ids => {
+    const key = rkey(ids), n = rows.filter(o => rkey(o.ids) === key).length, e = VL[key];
+    e.textContent = n || "";
+    let X = mx, Y = my;
+    if (ids.length === 1) { const p = pos[ids[0]]; X = p.X + Math.cos(p.a) * p.r * 0.45; Y = p.Y + Math.sin(p.a) * p.r * 0.45 + 6; }
+    else if (ids.length === 2) { const [p, q] = ids.map(i => pos[i]); const a = Math.atan2(Math.sin(p.a) + Math.sin(q.a), Math.cos(p.a) + Math.cos(q.a)); const m = Math.min(p.r, q.r) * 0.55 + 6; X = mx + Math.cos(a) * m; Y = my + Math.sin(a) * m + 6; }
+    else Y = my + 6;
+    mv(e, X, Y);
+  });
+  $("#regions").innerHTML = REG.map(ids => {
+    const list = rows.filter(o => rkey(o.ids) === rkey(ids));
+    return '<li' + (list.length ? '' : ' class="z"') + '><details><summary>' + esc(rname(ids)) + '</summary>' + list.map(o => '<div class="row"><i class="dm" style="background:' + (o.c.status === "fails" ? "var(--red)" : "var(--gray)") + '"></i><div>' + esc(o.c.text) + '<div class="m">' + fmt(o.c.date) + (o.c.prec === "month" ? ' (month only)' : o.c.prec === "video" ? ' (video date)' : '') + ' · ' + esc(STATUS[o.c.status] || o.c.status) + '</div></div></div>').join("") + '</details><b>' + list.length + '</b></li>';
+  }).join("");
+  const early = rows.filter(o => o.c.date < START).length, vd = rows.filter(o => o.c.prec === "video").length;
+  $("#vcap").textContent = rows.length + (rows.length === 1 ? " claim" : " claims") + (mode === "all" ? " logged" : " shown false by a source") + " by " + fmt(cut) + "." +
+    (vd ? " " + vd + (vd === 1 ? " is" : " are") + " dated by the video " + (vd === 1 ? "it comes" : "they come") + " from." : "") + (early ? " " + early + (early === 1 ? " is" : " are") + " from before the chart starts." : "") +
+    " Circle areas match the counts and use one scale in both views. The overlaps are drawn roughly, so go by the numbers, not the size of each overlap.";
+  const und = CLAIMS.filter(c => !c.date && c.kind !== "right" && (mode === "all" || c.falseBy.length));
+  $("#undated").textContent = und.length ? "Not on the diagram because the tracker gives no date: " + und.map(c => c.text.split(";")[0] + " (" + c.people.map(sn).join(" and ") + (c.year && /\d/.test(c.year) ? ", " + c.year : "") + ")").join("; ") + "." : "";
+  $("#vhed").textContent = (mode === "all" ? CFG.vAll : CFG.vFalse) + " by " + fmt(cut);
+}
+const setMode = m => { mode = m; $("#mAll").setAttribute("aria-pressed", m === "all"); $("#mFalse").setAttribute("aria-pressed", m === "false"); venn(); };
+$("#mAll").addEventListener("click", () => setMode("all"));
+$("#mFalse").addEventListener("click", () => setMode("false"));
+const ro2 = new ResizeObserver(venn); ro2.observe(vs);
+
+function render() {
+  const cut = dateOf(+slider.value);
+  const f = new Date(cut.getFullYear(), cut.getMonth(), 1);
+  $("#stamp").innerHTML = esc(fmt(cut)) + '<small>month stamp: ' + esc(fmt(f)) + '</small>';
+  slider.setAttribute("aria-valuetext", fmt(cut));
+  hideTip(); draw(); figs(); list(); venn();
+}
+
+const jump = dir => {
+  const cut = dateOf(+slider.value);
+  let t = dir < 0 ? (cut.getDate() === 1 ? new Date(cut.getFullYear(), cut.getMonth() - 1, 1) : new Date(cut.getFullYear(), cut.getMonth(), 1)) : new Date(cut.getFullYear(), cut.getMonth() + 1, 1);
+  slider.value = Math.max(0, Math.min(+slider.max, dayOf(t))); render();
+};
+$("#prev").addEventListener("click", () => jump(-1));
+$("#next").addEventListener("click", () => jump(1));
+slider.addEventListener("input", render);
+
+let timer = null;
+const stop = () => { clearInterval(timer); timer = null; $("#play").textContent = "Play"; };
+$("#play").addEventListener("click", () => {
+  if (timer) return stop();
+  if (+slider.value >= dayOf(today) || +slider.value >= +slider.max) slider.value = 0;
+  $("#play").textContent = "Pause";
+  const fast = matchMedia("(prefers-reduced-motion: reduce)").matches ? 900 : 450;
+  timer = setInterval(() => {
+    const cut = dateOf(+slider.value), nx = new Date(cut.getFullYear(), cut.getMonth() + 1, 1);
+    if (nx > today) { slider.value = dayOf(today); render(); return stop(); }
+    slider.value = dayOf(nx); render();
+  }, fast);
+});
+
+const total = p => VIDEOS.filter(v => v.p === p).length;
+$("#hed").textContent = CFG.hed; $("#dek").textContent = CFG.dek; $("#vdek").textContent = CFG.vdek; $("#vwhat").textContent = CFG.vwhat; $("#vsrc").textContent = CFG.vsrc;
+$("#srcs").innerHTML = "Claims trackers: " + SOURCES.map(s => '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + '</a>').join(", ") + ".";
+$("#foot").textContent = CFG.foot;
+
+const ro = new ResizeObserver(draw); ro.observe(svg);
+render();
+}
+</script>
+</body>
+</html>
