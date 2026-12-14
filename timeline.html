@@ -71,15 +71,13 @@ summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weig
 footer{color:var(--mute);font-size:13px;padding-top:28px;padding-bottom:40px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
-</head>
+<script>try{var t=localStorage.getItem('sct-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script></head>
 <body>
 <style>
-.sct{--s-bg:#f5f6f8;--s-ink:#16181d;--s-mute:#5b6270;--s-line:#dfe2e7;--s-link:#1c64c4;font:14.5px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--s-bg);border-bottom:1px solid var(--s-line);color:var(--s-ink)}
-@media (prefers-color-scheme:dark){.sct{--s-bg:#1b232a;--s-ink:#e9edf1;--s-mute:#a2acb7;--s-line:#2c3640;--s-link:#7db4f5}}
-:root[data-theme=light] .sct{--s-bg:#f5f6f8;--s-ink:#16181d;--s-mute:#5b6270;--s-line:#dfe2e7;--s-link:#1c64c4}
-:root[data-theme=dark] .sct{--s-bg:#1b232a;--s-ink:#e9edf1;--s-mute:#a2acb7;--s-line:#2c3640;--s-link:#7db4f5}
+:root{--bg:light-dark(#f7f5f1,#15191e);--ink:light-dark(#23262b,#e8ecf0);--mute:light-dark(#5e6470,#a3adb8);--panel:light-dark(#ffffff,#1e242b);--rule:light-dark(#e6e2da,#2c343d);--red:light-dark(#b84a4f,#f0767a);--slate:light-dark(#3f72ad,#6fa8f0);--gold:light-dark(#b08316,#e8b64a);--link:light-dark(#2f5f96,#7fb0ee)}
+.sct{--s-bg:light-dark(#ffffff,#1b2026);--s-ink:light-dark(#23262b,#e8ecf0);--s-mute:light-dark(#5e6470,#a3adb8);--s-line:light-dark(#e6e2da,#2c343d);--s-link:light-dark(#2f5f96,#7fb0ee);font:15px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--s-bg);border-bottom:1px solid var(--s-line);color:var(--s-ink)}
 .sct .in{max-width:1240px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:8px 22px;flex-wrap:wrap}
-.sct .brand{font:700 17px/1.2 Georgia,"Times New Roman",serif;color:var(--s-ink);text-decoration:none;white-space:nowrap}
+.sct .brand{font:700 20px/1.2 Georgia,"Times New Roman",serif;color:var(--s-ink);text-decoration:none;white-space:nowrap}
 .sct .brand i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-left:3px;vertical-align:2px}
 .sct nav{display:flex;gap:4px 16px;overflow-x:auto;scrollbar-width:none;max-width:100%}
 .sct nav a{color:var(--s-mute);text-decoration:none;white-space:nowrap;padding:6px 0;border-bottom:2px solid transparent;display:inline-flex;align-items:center;gap:6px}
@@ -91,8 +89,11 @@ footer{color:var(--mute);font-size:13px;padding-top:28px;padding-bottom:40px}
 .sct .tabs{max-width:1240px;margin:0 auto;padding:0 20px 10px;display:flex;gap:8px;flex-wrap:wrap}
 .sct .tabs a{color:var(--s-ink);text-decoration:none;border:1px solid var(--s-line);border-radius:999px;padding:5px 12px;font-size:14px}
 .sct .tabs a.on{background:var(--s-ink);color:var(--s-bg);border-color:var(--s-ink)}
+.sct .theme{margin-left:auto;font:inherit;font-size:14px;min-height:40px;padding:0 14px;border:1px solid var(--s-line);border-radius:999px;background:var(--s-bg);color:var(--s-ink);cursor:pointer}
 details.hw summary{cursor:pointer;color:inherit;opacity:.8}
-</style><div class="sct"><div class="in"><a class="brand" href="index.html">Stream Claims Tracker<i style="background:#e03e44"></i><i style="background:#257de0"></i><i style="background:#d99a00"></i></a><nav aria-label="Pages"><a href="index.html">Feed</a><a href="hasan.html"><i class="dt" style="background:#e03e44"></i>Hasan Piker</a><a href="fuentes.html"><i class="dt" style="background:#257de0"></i>Nick Fuentes</a><a href="asmongold.html"><i class="dt" style="background:#d99a00"></i>Asmongold</a><a href="mentions.html">Mentions</a><a href="timeline.html" class="here" aria-current="page">Charts</a><a href="overview.html">All pages</a></nav></div><div class="tabs" role="navigation" aria-label="Charts"><a href="timeline.html" class="on" aria-current="page">Everyone</a><a href="timeline-hasan.html">Hasan&#x27;s side</a><a href="timeline-fuentes.html">Fuentes&#x27;s side</a></div><details class="nt"><summary>About this site</summary><p>This site summarizes what Asmongold (Zach), Hasan Piker, Nick Fuentes and others said in videos and posts. A claim marked “not checked” is an allegation by the person named, not an established fact. A claim counts as checked only where a cited public source backs it or contradicts it. Timestamps come from YouTube auto captions, so wording can be off; follow the links to hear the words yourself.</p></details></div>
+</style><div class="sct"><div class="in"><a class="brand" href="index.html">Stream Claims Tracker<i style="background:#b84a4f"></i><i style="background:#3f72ad"></i><i style="background:#b08316"></i></a><nav aria-label="Pages"><a href="index.html">Feed</a><a href="mentions-chart.html" class="here" aria-current="page">Charts</a><a href="overview.html">About</a></nav><button type="button" class="theme" id="theme">Dark mode</button></div><div class="tabs" role="navigation" aria-label="Charts"><a href="mentions-chart.html">Mentions by channel</a><a href="timeline.html" class="on" aria-current="page">Claims: everyone</a><a href="timeline-hasan.html">Claims: Hasan&#x27;s side</a><a href="timeline-fuentes.html">Claims: Fuentes&#x27;s side</a></div><details class="nt"><summary>About this site</summary><p>This site summarizes what Asmongold (Zach), Hasan Piker, Nick Fuentes and others said in videos and posts. A claim marked “not checked” is an allegation by the person named, not an established fact. A claim counts as checked only where a cited public source backs it or contradicts it. Timestamps come from YouTube auto captions, so wording can be off; follow the links to hear the words yourself.</p></details></div><script>(function(){var b=document.getElementById('theme');if(!b)return;var r=document.documentElement,m=window.matchMedia('(prefers-color-scheme: dark)');
+function cur(){return r.dataset.theme||(m.matches?'dark':'light')}function lab(){b.textContent=cur()==='dark'?'Light mode':'Dark mode'}
+b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('sct-theme',n)}catch(e){}lab()});lab()})()</script>
 <header>
 <span class="tab">YouTube drama tracker</span>
 <h1 id="hed">Asmongold's videos about Hasan Piker, month by month</h1>
