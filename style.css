@@ -202,6 +202,15 @@ details.ev p{margin:0;padding:0 12px 10px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 14px}
 .chips a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--btnline);border-radius:999px;background:var(--card);color:var(--ink);text-decoration:none;font-size:15px}
 .chips a.on{background:var(--ink);border-color:var(--ink);color:var(--on);font-weight:600}
+.pfbar{margin:12px 0 14px}
+.pflabel{display:block;font-size:13px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--mute);margin:0 0 6px}
+.pfrow{display:flex;flex-wrap:wrap;gap:8px}
+.pfb{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--btnline);border-radius:999px;background:var(--card);color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
+.pfb[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--on);font-weight:600}
+.pfb:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.pfshow{margin:10px 0 0;font-size:15px;color:var(--mute)}
+.pfshow b{color:var(--ink)}
+.pfshow a{color:inherit}
 .feed h1{font-size:clamp(28px,4.4vw,40px)}
 .empty{display:none;text-align:center;color:var(--mute);padding:30px 0}
 @media (max-width:720px){.post{border-radius:16px;margin:14px 0;padding:14px 16px}.vid{margin:8px -14px 6px}.vid figcaption{padding:7px 14px 0}.claim{font-size:17px}}
