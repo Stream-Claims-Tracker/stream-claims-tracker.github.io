@@ -272,3 +272,33 @@ svg .fm{stroke:var(--ink);stroke-width:1.5;stroke-dasharray:3 3}svg .fml{fill:va
 .drawer .lede,.drawer .note{font-size:14px}
 @media (prefers-reduced-motion:reduce){.drawer{transition:none}}
 @media (max-width:640px){.drawer .dtab{display:none}.drawer{top:70px;width:calc(100vw - 16px)}.theme{min-height:34px;font-size:13px;padding:0 11px}}
+
+:root{--sc-holds:#3a8a50;--sc-unclear:#7a62c9;--sc-unch:#a8a296;--sc-unch2:#cbc6bc;--sc-fails:#c2457a}
+:root[data-theme=dark]{--sc-holds:#4fa86a;--sc-unclear:#9283dc;--sc-unch:#6f6c66;--sc-unch2:#56544f;--sc-fails:#ea6c98}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--sc-holds:#4fa86a;--sc-unclear:#9283dc;--sc-unch:#6f6c66;--sc-unch2:#56544f;--sc-fails:#ea6c98}}
+.sc{margin:8px 0 24px}
+.sc .lede{color:var(--mute);margin:6px 0 14px;max-width:62ch}
+.sclegend{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0 0 16px;font-size:14px}
+.sclegend span{display:inline-flex;align-items:center;gap:6px}
+.ssw{width:12px;height:12px;border-radius:3px;display:inline-block;flex:none}
+.s-holds{background:var(--sc-holds)}.s-unclear{background:var(--sc-unclear)}.s-fails{background:var(--sc-fails)}
+.s-unch{background:repeating-linear-gradient(135deg,var(--sc-unch) 0 3px,var(--sc-unch2) 3px 6px)}
+.scrow{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:0 0 10px}
+.scrow.all{border-width:2px}
+.schd{display:flex;align-items:center;gap:8px;margin:0 0 8px;font-size:15px}
+.schd .n{margin-left:auto;color:var(--mute);font-size:14px}
+.schd .dot.other{background:var(--gray)}
+.scbar{display:flex;gap:2px;height:14px;width:100%}
+.scbar i{display:block;height:100%;border-radius:2px;min-width:3px}
+.scbar i:last-child{border-radius:2px 4px 4px 2px}
+.scnums{display:flex;flex-wrap:wrap;gap:4px 14px;margin:8px 0 0;font-size:13px;color:var(--mute)}
+.scnums span{display:inline-flex;align-items:center;gap:5px}
+.scnums b{color:var(--ink);font-weight:600}
+.scdef{margin:16px 0 0;font-size:14px}
+.scdef dt{font-weight:600;display:flex;align-items:center;gap:6px;margin-top:8px}
+.scdef dd{margin:2px 0 0 18px;color:var(--mute)}
+.sctable{margin:16px 0 0}
+.sctable summary{cursor:pointer;font-size:14px;color:var(--link)}
+.sctable table{border-collapse:collapse;margin-top:8px;font-size:14px;width:100%}
+.sctable th,.sctable td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:right}
+.sctable th:first-child,.sctable td:first-child{text-align:left}
