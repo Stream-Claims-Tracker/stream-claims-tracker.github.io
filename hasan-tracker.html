@@ -6,7 +6,7 @@ function cur(){return r.dataset.theme||(m.matches?'dark':'light')}function lab()
 b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('sct-theme',n)}catch(e){}lab()});lab()})()</script><main class="wrap">
 <h1>Hasan Piker claims tracker</h1>
 <details class="about"><summary>About this site</summary><p class="asof">Data as of Dec 15, 2026</p><div class="note">This site summarizes what Asmongold (Zach), Hasan Piker, Nick Fuentes and others said in videos and posts. A claim marked “not checked” is an allegation by the person named, not an established fact. A claim counts as checked only where a cited public source backs it or contradicts it. Timestamps come from YouTube auto captions, so wording can be off; follow the links to hear the words yourself.</div></details>
-<div class="keys"><div class="key"><b>Status:</b><span><i class="sw" style="background:var(--gray)"></i>not checked</span><span><i class="sw" style="background:var(--green)"></i>claim holds</span><span><i class="sw" style="background:var(--pink)"></i>claim fails</span><span><i class="sw" style="background:var(--purple)"></i>unclear</span><span><i class="sw" style="background:var(--orange)"></i>violent clip, speaker unconfirmed</span></div><div class="key"><b>People:</b><span><i class="sw" style="background:var(--red)"></i>Hasan Piker</span><span><i class="sw" style="background:var(--blue)"></i>Nick Fuentes</span><span><i class="sw" style="background:var(--yellow)"></i>Asmongold (Zach)</span><span><i class="sw" style="background:var(--teal)"></i>shown right</span></div></div><details class="about fold" id="s-channels-to-search"><summary>Channels to search</summary>
+<div class="keys"><div class="key"><b>Status:</b><span><i class="sw" style="background:var(--gray)"></i>not checked</span><span><i class="sw" style="background:var(--green)"></i>backed by sources</span><span><i class="sw" style="background:var(--pink)"></i>not backed</span><span><i class="sw" style="background:var(--purple)"></i>unclear or opinion</span><span><i class="sw" style="background:var(--orange)"></i>violent clip, speaker unconfirmed</span></div><div class="key"><b>People:</b><span><i class="sw" style="background:var(--red)"></i>Hasan Piker</span><span><i class="sw" style="background:var(--blue)"></i>Nick Fuentes</span><span><i class="sw" style="background:var(--yellow)"></i>Asmongold (Zach)</span></div></div><details class="about fold" id="s-channels-to-search"><summary>Channels to search</summary>
 <p>Hasan streams live on Twitch, and his YouTube channels carry the VODs and edits. These three are the ones to search for claims.</p>
 <div class="tw"><table class="h-hasan">
 <thead><tr>
@@ -48,9 +48,9 @@ b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.data
 <p>A channel called Hasanabi Productions is a fan channel, so it is left out. The related <a href="fuentes-tracker.html">Fuentes claims tracker</a> and <a href="asmongold-tracker.html">Asmongold claims tracker</a> use the same setup.</p>
 </details><details class="about fold" id="s-how-this-tracker-works"><summary>How this tracker works</summary>
 <p>Each row is one claim that Hasan Piker lied, said something false or did something harmful, with who made the claim and where. A claim stays an allegation until a reliable public source settles it.</p>
-<ul><li><strong>Alleged by Zach, not checked:</strong> the claim comes from Asmongold (Zach) and no outside source has been found yet.</li><li><strong>Checked: Zach's claim holds:</strong> a cited source backs what Zach said about Hasan.</li><li><strong>Checked: Zach's claim fails:</strong> a cited source contradicts what Zach said.</li><li><strong>Unclear:</strong> sources conflict, the claim is opinion, or it is too vague (no names, dates or clips) to check.</li></ul>
+<ul><li><strong>Alleged by Zach, not checked:</strong> the claim comes from Asmongold (Zach) and no outside source has been found yet.</li><li><strong>Checked: Zach's claim holds:</strong> a cited source backs what Zach said about Hasan.</li><li><strong>Checked: Zach's claim fails:</strong> a cited source contradicts what Zach said.</li><li><strong>Unclear or opinion:</strong> sources conflict, the claim is opinion, or it is too vague (no names, dates or clips) to check.</li></ul>
 <p>Timestamps come from YouTube auto captions pulled on Dec 13, so wording can be off, and each time links to that moment. Speakers are worked out from context, so "likely" and "unclear" mark the weaker ones. Rows 18 to 28 come from people other than Zach or from his X posts (the lawyer Legal Mindset, who is a party to his own claims, Fuentes, and Asmongold on X); for them "Alleged by Zach, not checked" just means unchecked.</p>
-<p><strong>Color key.</strong> Status cells: gray is not checked, green is a claim that holds, pink is a claim that fails, purple is unclear. An orange claim cell is a violent clip whose speaker isn't confirmed. Table headers and the Made by column use one color per person: red for Hasan, blue for Fuentes, yellow for Asmongold (Zach). Teal headers mark points where someone was shown right.</p>
+<p><strong>Color key.</strong> Status cells: gray is not checked, green is backed by sources, pink is not backed, purple is unclear or opinion. An orange claim cell is a violent clip whose speaker isn't confirmed. Table headers and the Made by column use one color per person: red for Hasan, blue for Fuentes, yellow for Asmongold (Zach). The last table lists points where a source shows someone was right.</p>
 </details><h2 id="s-claims-log">Claims log</h2>
 <p>Twenty-eight claims are logged: 22 from four Asmongold videos and 6 from X posts by Fuentes and Asmongold. One holds up against a public source (stealing from big corporations); the rest are unchecked, opinion, or too vague to check.</p>
 <div class="tw"><table class="h-hasan">
@@ -62,15 +62,15 @@ b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.data
 <th>Evidence and sources</th>
 <th>Status</th>
 </tr></thead><tbody>
-<tr>
+<tr id="row-1">
 <td data-label="#">1</td>
 <td data-label="Claim against Hasan">After a mosque shooting, Hasan put Asmongold on a "pipeline" toward neo-Nazis; Zach calls it made up</td>
 <td class="p-asmon" data-label="Made by">Zach</td>
 <td data-label="Video, time"><a href="https://www.youtube.com/watch?v=PdVA-eBvyOw&amp;t=41s" rel="nofollow noopener">What the f*ck is Hasan doing..</a> (Asmongold TV, Dec 12, 2026), 0:41; Zach disputes at <a href="https://www.youtube.com/watch?v=PdVA-eBvyOw&amp;t=53s" rel="nofollow noopener">0:53</a></td>
 <td data-label="Evidence and sources">Hasan's own words play at 0:41 (again at 10:39): Asmongold is a step toward Fuentes, then neo-Nazis. The shooting is likely the Milwaukee Islamic Da'wa Center attack on Dec 11, 2026 (<a href="https://aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-did-right-wing-rhetoric-drive-hate" rel="nofollow noopener">Al Jazeera</a>). In Jan 2025 Hasan said Asmongold had "opened up your environment to Nazis" (<a href="https://dotesports.com/streaming/news/hasan-says-asmongold-has-created-environment-for-nazis-your-intention-at-that-point-doesnt-matter" rel="nofollow noopener">Dot Esports</a>). An opinion, not a checkable fact.</td>
-<td class="st-unclear" data-label="Status">Unclear</td>
+<td class="st-unclear" data-label="Status">Unclear or opinion</td>
 </tr>
-<tr>
+<tr id="row-2">
 <td data-label="#">2</td>
 <td data-label="Claim against Hasan">Hasan called Asmongold pro-Israel; Zach says that is false</td>
 <td class="p-asmon" data-label="Made by">Zach</td>
@@ -78,23 +78,23 @@ b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.data
 <td data-label="Evidence and sources">The speaker at 37:58 is unclear: a question put to Hasan, or Hasan reading it.</td>
 <td class="st-unchecked" data-label="Status">Alleged by Zach, not checked</td>
 </tr>
-<tr>
+<tr id="row-3">
 <td data-label="#">3</td>
 <td data-label="Claim against Hasan">Hasan's reason for not switching to Linux is an excuse</td>
 <td class="p-asmon" data-label="Made by">Zach</td>
 <td data-label="Video, time"><a href="https://www.youtube.com/watch?v=PdVA-eBvyOw&amp;t=2376s" rel="nofollow noopener">Same video, 39:36</a>; Hasan's reason at 39:19</td>
 <td data-label="Evidence and sources">Hasan argued most people can't realistically switch and that boycotts must be "hyper-targeted" (<a href="https://www.newsbreak.com/prime-timer-378674882/5065437104586-viewers-bring-up-trading-windows-for-linux-and-hasan-completely-crashes-out-on-live-stream" rel="nofollow noopener">NewsBreak, Dec 12, 2026</a>). A judgment, not a fact.</td>
-<td class="st-unclear" data-label="Status">Unclear</td>
+<td class="st-unclear" data-label="Status">Unclear or opinion</td>
 </tr>
-<tr>
+<tr id="row-4">
 <td data-label="#">4</td>
 <td data-label="Claim against Hasan">Hasan lies in general, "as always"</td>
 <td class="p-asmon" data-label="Made by">Zach</td>
 <td data-label="Video, time"><a href="https://www.youtube.com/watch?v=PdVA-eBvyOw&amp;t=581s" rel="nofollow noopener">Same video, 9:41</a></td>
 <td data-label="Evidence and sources">No specific statement named at that point.</td>
-<td class="st-unclear" data-label="Status">Unclear</td>
+<td class="st-unclear" data-label="Status">Unclear or opinion</td>
 </tr>
-<tr>
+<tr id="row-5">
 <td data-label="#">5</td>
 <td data-label="Claim against Hasan">Hasan "regularly encourages terrorism" and hosted and openly endorsed a terrorist</td>
 <td class="p-asmon" data-label="Made by">Zach</td>
@@ -102,7 +102,7 @@ b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.data
 <td data-label="Evidence and sources">No guest is named in the captions. Related record: Twitch suspended Hasan in May 2025 under its terrorist-content rules after he read the DC Jewish museum shooter's manifesto on stream; he said he was analyzing it critically (<a href="https://tribune.com.pk/story/2547725/hasanabi-banned-from-twitch-for-violating-terrorist-content-policy-after-covering-museum-shooting" rel="nofollow noopener">Express Tribune</a>). A Detroit man who hosted Hasan's crew in Aug 2025 was later charged over threats, with no sign Hasan knew or endorsed him (<a href="https://freebeacon.com/media/detroit-man-featured-on-hasan-piker-live-stream-arrested-for-making-terroristic-threats/" rel="nofollow noopener">Free Beacon</a>).</td>
 <td class="st-unchecked" data-label="Status">Alleged by Zach, not checked</td>
 </tr>
-<tr>
+<tr id="row-6">
 <td data-label="#">6</td>
 <td data-label="Claim against Hasan">Several Hasan fans were convicted of domestic terrorism, about five arrested</td>
 <td class="p-asmon" data-label="Made by">Zach</td>
@@ -110,23 +110,23 @@ b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.data
 <td data-label="Evidence and sources">At <a href="https://www.youtube.com/watch?v=PdVA-eBvyOw&amp;t=104s" rel="nofollow noopener">1:44</a> and 2:04 Zach says a jailed man who shot a police officer had tweeted at Hasan and asked him for weapons. No names or cases in the captions.</td>
 <td class="st-unchecked" data-label="Status">Alleged by Zach, not checked</td>
 </tr>
-<tr>
+<tr id="row-7">
 <td data-label="#">7</td>
 <td data-label="Claim against Hasan">Hasan defends "microlooting"</td>
 <td class="p-asmon" data-label="Made by">Zach</td>
 <td data-label="Video, time"><a href="https://www.youtube.com/watch?v=PdVA-eBvyOw&amp;t=291s" rel="nofollow noopener">Same video, 4:51</a></td>
 <td data-label="Evidence and sources">On a New York Times podcast (Apr 22, 2026) Hasan said "I'm pro stealing from big corporations" (<a href="https://reason.com/2026/04/24/hasan-piker-and-jia-tolentino-the-leftists-who-think-stealing-is-great/" rel="nofollow noopener">Reason</a>).</td>
-<td class="st-holds" data-label="Status">Checked: Zach's claim holds</td>
+<td class="st-holds" data-label="Status">Backed by sources</td>
 </tr>
-<tr>
+<tr id="row-8">
 <td data-label="#">8</td>
 <td class="violent" data-label="Claim against Hasan">Violent clips, including one calling for killing people in the street, which Zach presents as Hasan <span class="tag">Violent clip, speaker unconfirmed</span></td>
 <td class="p-asmon" data-label="Made by">Zach</td>
 <td data-label="Video, time"><a href="https://www.youtube.com/watch?v=PdVA-eBvyOw&amp;t=65s" rel="nofollow noopener">Same video, 1:05</a> and <a href="https://www.youtube.com/watch?v=PdVA-eBvyOw&amp;t=80s" rel="nofollow noopener">1:20</a></td>
 <td data-label="Evidence and sources">Violent clips with the speaker unconfirmed: the captions don't name who is speaking. Watch before quoting them as Hasan.</td>
-<td class="st-unclear" data-label="Status">Unclear</td>
+<td class="st-unclear" data-label="Status">Unclear or opinion</td>
 </tr>
-<tr>
+<tr id="row-9">
 <td data-label="#">9</td>
 <td data-label="Claim against Hasan">Hasan breaks his own boycotts by using Windows and drinking Coke Zero</td>
 <td class="p-asmon" data-label="Made by">Zach</td>
@@ -134,7 +134,7 @@ b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.data
 <td data-label="Evidence and sources">Who raises the Coke at 44:33 is unclear. Hasan (likely) says at 44:51 that he didn't know it was on the list.</td>
 <td class="st-unchecked" data-label="Status">Alleged by Zach, not checked</td>
 </tr>
-<tr>
+<tr id="row-10">
 <td data-label="#">10</td>
 <td data-label="Claim against Hasan">Hasan lies constantly about his tech knowledge, though he worked on a website in college</td>
 <td class="p-asmon" data-label="Made by">Zach</td>
@@ -142,7 +142,7 @@ b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.data
 <td data-label="Evidence and sources">No source checked yet.</td>
 <td class="st-unchecked" data-label="Status">Alleged by Zach, not checked</td>
 </tr>
-<tr>
+<tr id="row-11">
 <td data-label="#">11</td>
 <td data-label="Claim against Hasan">It's a lie that Hasan can't leave Twitch; he could stream on Kick</td>
 <td class="p-asmon" data-label="Made by">Zach</td>
@@ -150,7 +150,7 @@ b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.data
 <td data-label="Evidence and sources">No source checked yet.</td>
 <td class="st-unchecked" data-label="Status">Alleged by Zach, not checked</td>
 </tr>
-<tr>
+<tr id="row-12">
 <td data-label="#">12</td>
 <td data-label="Claim against Hasan">Hasan's fix for the Coke was to hide it in a glass and lie, not stop drinking it</td>
 <td class="p-asmon" data-label="Made by">Zach</td>
@@ -158,15 +158,15 @@ b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.data
 <td data-label="Evidence and sources">No source checked yet.</td>
 <td class="st-unchecked" data-label="Status">Alleged by Zach, not checked</td>
 </tr>
-<tr>
+<tr id="row-13">
 <td data-label="#">13</td>
 <td data-label="Claim against Hasan">Hasan is a narcissistic liar who projects and reframes</td>
 <td class="p-asmon" data-label="Made by">Zach</td>
 <td data-label="Video, time"><a href="https://www.youtube.com/watch?v=NOAUw3Fw7qc&amp;t=108s" rel="nofollow noopener">Hasan tried to dig up dirt on me..</a> (Asmongold TV, Sep 30, 2026), 1:48; again at 7:37</td>
 <td data-label="Evidence and sources">An opinion, not a checkable fact.</td>
-<td class="st-unclear" data-label="Status">Unclear</td>
+<td class="st-unclear" data-label="Status">Unclear or opinion</td>
 </tr>
-<tr>
+<tr id="row-14">
 <td data-label="#">14</td>
 <td data-label="Claim against Hasan">Hasan used an electric collar on his dog</td>
 <td class="p-asmon" data-label="Made by">Zach (likely, by implication)</td>
@@ -174,15 +174,15 @@ b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.data
 <td data-label="Evidence and sources">Hasan answers at 2:39 that thousands of hours of footage of his dog outweigh a 20-second clip.</td>
 <td class="st-unchecked" data-label="Status">Alleged by Zach, not checked</td>
 </tr>
-<tr>
+<tr id="row-15">
 <td data-label="#">15</td>
 <td class="violent" data-label="Claim against Hasan">A clip of someone threatening to kill a dog if it runs, presented as Hasan <span class="tag">Violent clip, speaker unconfirmed</span></td>
 <td class="p-asmon" data-label="Made by">Zach</td>
 <td data-label="Video, time"><a href="https://www.youtube.com/watch?v=NOAUw3Fw7qc&amp;t=462s" rel="nofollow noopener">Same video, 7:42</a></td>
 <td data-label="Evidence and sources">Violent clip with the speaker unconfirmed: the captions don't say who is speaking. Watch before quoting it as Hasan.</td>
-<td class="st-unclear" data-label="Status">Unclear</td>
+<td class="st-unclear" data-label="Status">Unclear or opinion</td>
 </tr>
-<tr>
+<tr id="row-16">
 <td data-label="#">16</td>
 <td data-label="Claim against Hasan">Hasan's chat celebrates terrorism, and the creators Twitch banned were pro-Hamas, not just pro-Palestine</td>
 <td class="p-asmon" data-label="Made by">Zach</td>
@@ -190,15 +190,15 @@ b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.data
 <td data-label="Evidence and sources">No source checked yet.</td>
 <td class="st-unchecked" data-label="Status">Alleged by Zach, not checked</td>
 </tr>
-<tr>
+<tr id="row-17">
 <td data-label="#">17</td>
 <td data-label="Claim against Hasan">Hasan invents things about people he dislikes and "blatantly" lies</td>
 <td class="p-asmon" data-label="Made by">Zach</td>
 <td data-label="Video, time"><a href="https://www.youtube.com/watch?v=VVQsY5EQ3EQ&amp;t=267s" rel="nofollow noopener">Hasan is lying again.. Lawyer says it's defamation</a> (Asmongold TV, Jul 6, 2025), 4:27; again at 6:50 and 21:00</td>
 <td data-label="Evidence and sources">An opinion, not a checkable fact.</td>
-<td class="st-unclear" data-label="Status">Unclear</td>
+<td class="st-unclear" data-label="Status">Unclear or opinion</td>
 </tr>
-<tr>
+<tr id="row-18">
 <td data-label="#">18</td>
 <td data-label="Claim against Hasan">Hasan defamed the lawyer Legal Mindset by calling him a fake lawyer</td>
 <td data-label="Made by">Legal Mindset, a party to the dispute; Zach agrees</td>
@@ -206,7 +206,7 @@ b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.data
 <td data-label="Evidence and sources">At 8:35 he says he has a law degree and notes that public figures face a higher bar for defamation. Not independently checked.</td>
 <td class="st-unchecked" data-label="Status">Alleged by Zach, not checked</td>
 </tr>
-<tr>
+<tr id="row-19">
 <td data-label="#">19</td>
 <td data-label="Claim against Hasan">Hasan falsely said the lawyer sells "passport bro" courses and streams mainly on Rumble</td>
 <td data-label="Made by">Legal Mindset</td>
@@ -214,7 +214,7 @@ b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.data
 <td data-label="Evidence and sources">No source checked yet.</td>
 <td class="st-unchecked" data-label="Status">Alleged by Zach, not checked</td>
 </tr>
-<tr>
+<tr id="row-20">
 <td data-label="#">20</td>
 <td data-label="Claim against Hasan">Hasan may have broken California's electronic harassment law by posting a photo to frighten someone</td>
 <td data-label="Made by">Legal Mindset</td>
@@ -222,39 +222,39 @@ b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.data
 <td data-label="Evidence and sources">The captions identify neither the photo nor the person.</td>
 <td class="st-unchecked" data-label="Status">Alleged by Zach, not checked</td>
 </tr>
-<tr>
+<tr id="row-21">
 <td data-label="#">21</td>
 <td data-label="Claim against Hasan">Hasan went to Berlin to visit a brothel</td>
 <td data-label="Made by">Legal Mindset; Zach repeats it</td>
 <td data-label="Video, time"><a href="https://www.youtube.com/watch?v=VVQsY5EQ3EQ&amp;t=1011s" rel="nofollow noopener">Same video, 16:51</a>; Zach at 17:32</td>
-<td data-label="Evidence and sources">Zach adds at 17:43 that the raid accusation against the brothel was found false. In Sep 2026 Zach said he never pushed this story (Asmongold tracker row 12).</td>
+<td data-label="Evidence and sources">Zach adds at 17:43 that the raid accusation against the brothel was found false. In Sep 2026 Zach said he never pushed this story (<a href="asmongold-tracker.html#row-12">Asmongold tracker row 12</a>).</td>
 <td class="st-unchecked" data-label="Status">Alleged by Zach, not checked</td>
 </tr>
-<tr>
+<tr id="row-22">
 <td data-label="#">22</td>
 <td data-label="Claim against Hasan">Hasan opposes paid foreign influence while speaking at an event a foreign government paid for</td>
 <td class="p-fuentes" data-label="Made by">Fuentes, in a post Zach reads</td>
 <td data-label="Video, time"><a href="https://www.youtube.com/watch?v=BQhnPEVjh9Y&amp;t=856s" rel="nofollow noopener">Hasan thought I'd take the bait..</a> (Asmongold TV, Dec 9, 2026), 14:16</td>
-<td data-label="Evidence and sources">An agenda read at 14:43 lists Hasan's panel as a partnership with Qatar's International Media Office. Fuentes tracker row 11.</td>
+<td data-label="Evidence and sources">An agenda read at 14:43 lists Hasan's panel as a partnership with Qatar's International Media Office. <a href="fuentes-tracker.html#row-11">Fuentes tracker row 11</a>.</td>
 <td class="st-unchecked" data-label="Status">Alleged by Zach, not checked</td>
 </tr>
-<tr>
+<tr id="row-23">
 <td data-label="#">23</td>
 <td data-label="Claim against Hasan">Hasan belongs in prison: "If Trump wants to win us back, putting Hasan Piker in prison forever would be a good start."</td>
 <td class="p-fuentes" data-label="Made by">Fuentes, on X</td>
 <td data-label="Video, time"><a href="https://x.com/NickJFuentes/status/2058676686598586596" rel="nofollow noopener">X post, May 24, 2026</a></td>
 <td data-label="Evidence and sources">The post names no crime. It is an opinion, so there is no fact to check.</td>
-<td class="st-unclear" data-label="Status">Unclear</td>
+<td class="st-unclear" data-label="Status">Unclear or opinion</td>
 </tr>
-<tr>
+<tr id="row-24">
 <td data-label="#">24</td>
 <td data-label="Claim against Hasan">Implied: Hasan is someone Trump could deport: "If Trump deports Sneako and Hasan Piker I will vote straight Republican in the midterms."</td>
 <td class="p-fuentes" data-label="Made by">Fuentes, on X</td>
 <td data-label="Video, time"><a href="https://x.com/NickJFuentes/status/2074085554333909411" rel="nofollow noopener">X post, Jul 6, 2026</a></td>
 <td data-label="Evidence and sources">Fuentes doesn't say this outright; it is read from his post. <a href="https://en.wikipedia.org/wiki/Hasan_Piker" rel="nofollow noopener">Wikipedia</a> says Hasan was born in New Brunswick, New Jersey, so he is a US citizen by birth.</td>
-<td class="st-unclear" data-label="Status">Unclear</td>
+<td class="st-unclear" data-label="Status">Unclear or opinion</td>
 </tr>
-<tr>
+<tr id="row-25">
 <td data-label="#">25</td>
 <td data-label="Claim against Hasan">Hasan has been "rehabilitated despite his animal abuse and support for terrorism"</td>
 <td class="p-fuentes" data-label="Made by">Fuentes, on X</td>
@@ -262,33 +262,33 @@ b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.data
 <td data-label="Evidence and sources">The same charges as rows 5 (terrorism) and 14 (dog). No source checked yet.</td>
 <td class="st-unchecked" data-label="Status">Alleged by Zach, not checked</td>
 </tr>
-<tr>
+<tr id="row-26">
 <td data-label="#">26</td>
 <td data-label="Claim against Hasan">In 2021 Hasan was "doing a podcast with a Zionist Jew" whose wife was serving in the IDF when they met</td>
 <td class="p-fuentes" data-label="Made by">Fuentes, on X, replying to Hasan</td>
 <td data-label="Video, time"><a href="https://x.com/NickJFuentes/status/2130357214636286335" rel="nofollow noopener">X post, Dec 8, 2026</a></td>
-<td data-label="Evidence and sources"><a href="https://en.wikipedia.org/wiki/Hasan_Piker" rel="nofollow noopener">Wikipedia</a> says Hasan co-hosted Leftovers with Ethan Klein from Sep 2021 to Oct 2023, so the podcast part holds. The details about Klein's wife weren't checked. Hasan's post he answered is Fuentes tracker row 15.</td>
-<td class="st-unclear" data-label="Status">Unclear</td>
+<td data-label="Evidence and sources"><a href="https://en.wikipedia.org/wiki/Hasan_Piker" rel="nofollow noopener">Wikipedia</a> says Hasan co-hosted Leftovers with Ethan Klein from Sep 2021 to Oct 2023, so the podcast part holds. The details about Klein's wife weren't checked. Hasan's post he answered is <a href="fuentes-tracker.html#row-15">Fuentes tracker row 15</a>.</td>
+<td class="st-unclear" data-label="Status">Unclear or opinion</td>
 </tr>
-<tr>
+<tr id="row-27">
 <td data-label="#">27</td>
 <td data-label="Claim against Hasan">Hasan said Israeli settlers were valid military targets and that there are "baby settlers"</td>
 <td class="p-asmon" data-label="Made by">Asmongold, on X, replying to Hasan</td>
 <td data-label="Video, time"><a href="https://x.com/Asmongold/status/2086672239970140487" rel="nofollow noopener">X post, Aug 10, 2026</a></td>
-<td data-label="Evidence and sources">Asmongold says the clip can be found but links none. It answers Hasan's post in Asmongold tracker row 21. Related to row 5. No source checked yet.</td>
+<td data-label="Evidence and sources">Asmongold says the clip can be found but links none. It answers Hasan's post in <a href="asmongold-tracker.html#row-21">Asmongold tracker row 21</a>. Related to row 5. No source checked yet.</td>
 <td class="st-unchecked" data-label="Status">Alleged by Zach, not checked</td>
 </tr>
-<tr>
+<tr id="row-28">
 <td data-label="#">28</td>
 <td data-label="Claim against Hasan">Hasan only pretends to back a boycott because it isn't aimed at him: "he will lie and pretend to support it" and "Big Walk isnt performative, but he is"</td>
 <td class="p-asmon" data-label="Made by">Asmongold, on X</td>
 <td data-label="Video, time"><a href="https://x.com/Asmongold/status/2131611872616952092" rel="nofollow noopener">X post, Dec 12, 2026</a></td>
-<td data-label="Evidence and sources">The post doesn't name Hasan, but Hasan quoted it the same day (Asmongold tracker row 18). An opinion about motives, so there is no fact to check.</td>
-<td class="st-unclear" data-label="Status">Unclear</td>
+<td data-label="Evidence and sources">The post doesn't name Hasan, but Hasan quoted it the same day (<a href="asmongold-tracker.html#row-18">Asmongold tracker row 18</a>). An opinion about motives, so there is no fact to check.</td>
+<td class="st-unclear" data-label="Status">Unclear or opinion</td>
 </tr>
 </tbody></table></div>
 <p>X posts (rows 23 to 28) were read on x.com while signed out on Dec 13, 2026. Profiles and single posts open without an account, but X search and full timelines need a sign-in, which wasn't used, so older posts may be missing. Videos inside posts couldn't be watched, including Asmongold's video reply to Hasan on Dec 10, 2026. Fuentes also called for Hasan's Twitch ban on X on Sep 15, 2025, as Sportskeeda reported, but that post wasn't found.</p>
-<h2 id="s-where-hasan-was-shown-to-be-right">Where Hasan was shown to be right</h2>
+<h2 id="s-where-hasan-was-shown-to-be-right">Where sources show Hasan was right</h2>
 <p>Three points from the first video go in Hasan's favor, one of them conceded by Zach himself.</p>
 <div class="tw"><table class="h-right">
 <thead><tr>

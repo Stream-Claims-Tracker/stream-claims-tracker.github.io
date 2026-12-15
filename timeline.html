@@ -131,7 +131,7 @@ b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.data
 </div>
 <details>
 <summary>How to read this diagram</summary><p class="dek">Each circle's area grows with the claims logged against that person up to the date on the slider. Where circles overlap, the claim involves two or all three of them.</p>
-<p>A claim is one row of the Hasan, Fuentes or Asmongold trackers saying that person lied, said something false or did something harmful. A row that appears in two trackers counts once. It sits in the circle of each person whose words or conduct it questions; a dispute between two of them (one says something about the other, who calls it false) sits in their overlap. Points where someone was shown right are not counted.</p>
+<p>A claim is one row of the Hasan, Fuentes or Asmongold trackers saying that person lied, said something false or did something harmful. A row that appears in two trackers counts once. It sits in the circle of each person whose words or conduct it questions; a dispute between two of them (one says something about the other, who calls it false) sits in their overlap. Points where a source shows someone was right are not counted.</p>
 <p>"All claims logged" counts every claim, checked or not, so most of it is still only what was said on stream. "Shown false by a source" counts only claims where a cited source shows that person's statement was untrue.</p>
 <p>Dates: the day the claim was made where the source gives it, or the 1st of the month when only the month is known. Claims from a video are placed on the video's date. Claims from before the chart starts count from the start.</p>
 </details>
@@ -913,9 +913,8 @@ const CLAIMS = [
 "status": "unclear",
 "falseBy": [],
 "refs": "Asmongold tracker 9",
-"d": null,
-"prec": null,
-"year": "date not given"
+"d": "2025-03-01",
+"prec": "month"
 },
 {
 "people": [
@@ -926,9 +925,8 @@ const CLAIMS = [
 "status": "unclear",
 "falseBy": [],
 "refs": "Asmongold tracker 10",
-"d": null,
-"prec": null,
-"year": "date not given"
+"d": "2025-11-01",
+"prec": "month"
 },
 {
 "people": [
@@ -1152,9 +1150,8 @@ const CLAIMS = [
 "fuentes"
 ],
 "refs": "Fuentes tracker 5",
-"d": null,
-"prec": null,
-"year": "2021"
+"d": "2021-01-01",
+"prec": "year"
 },
 {
 "people": [
@@ -1417,7 +1414,7 @@ const CLAIMS = [
 "people": [
 "hasan"
 ],
-"by": "Zach agreed",
+"by": "Hasan; Zach agrees",
 "text": "Hasan was unfairly kept out of Ludwig's Streamer Games",
 "status": "right",
 "falseBy": [],
@@ -1510,7 +1507,7 @@ const CLAIMS = [
 "kind": "right"
 }
 ];
-const STATUS = {unchecked:"Alleged, not checked",holds:"Checked: claim holds",fails:"Checked: claim fails, shown false",unclear:"Unclear",right:"Shown to be right"};
+const STATUS = {unchecked:"Allegation, not checked",holds:"Backed by sources",fails:"Not backed: sources contradict it",unclear:"Unclear or opinion",right:"Backed by sources: the speaker was right"};
 const SOURCES = [
 {
 "name": "Hasan claims tracker",
@@ -1572,7 +1569,7 @@ $("#filters").addEventListener("change", e => {
 $("#key").innerHTML = '<span>Line and dots: videos whose title names the person</span>' +
   '<span><i class="sw" style="background:var(--mute)"></i>Claims logged that day, in the colour of the person they are about, filled once any is backed or refuted by a source</span>' +
   '<span><i class="sw" style="border:2px solid var(--mute)"></i>Claims not checked yet</span>' +
-  '<span><i class="sw" style="background:var(--green)"></i>In the list: a point where the person was shown right</span>';
+  '<span><i class="sw" style="background:var(--green)"></i>In the list: a point where a source shows the person was right</span>';
 
 const vis = () => VIDEOS.filter(v => on.people.has(v.p) && on.ch.has(v.ch));
 const visC = () => DATED.filter(c => c.people.some(p => on.people.has(p)));
@@ -1688,7 +1685,7 @@ function list() {
     const d = new Date(Math.floor(k / 12), k % 12, 1);
     h += '<div class="month"><h3>' + fmt(d) + ' <span>· ' + arr.length + (arr.length === 1 ? ' item' : ' items') + '</span></h3>' + arr.map(it => it.k === "v"
       ? '<div class="row"><i style="background:' + pc(it.v.p) + '"></i><div><a href="' + esc(vurl(it.v.id)) + '" target="_blank" rel="noopener">' + esc(it.v.t) + '</a><div class="m">' + fmt(it.v.date) + ' · ' + esc(chName(it.v.ch)) + '</div></div></div>'
-      : '<div class="row"><i class="dm" style="background:' + (it.c.kind === "right" ? "var(--green)" : pc(it.c.about)) + '"></i><div>' + esc(it.c.text) + '<div class="m">' + esc(STATUS[it.c.status] || it.c.status) + ' · ' + esc(it.c.by) + (it.c.time ? ' at ' + esc(it.c.time) : '') + (it.c.prec === "month" ? ' · month only' : it.c.prec === "video" ? ' · dated by the video' : '') + ' · ' + esc(it.c.refs) + '</div></div></div>'
+      : '<div class="row"><i class="dm" style="background:' + (it.c.kind === "right" ? "var(--green)" : pc(it.c.about)) + '"></i><div>' + esc(it.c.text) + '<div class="m">' + esc(STATUS[it.c.status] || it.c.status) + ' · ' + esc(it.c.by) + (it.c.time ? ' at ' + esc(it.c.time) : '') + (it.c.prec === "year" ? ' · year only' : it.c.prec === "month" ? ' · month only' : it.c.prec === "video" ? ' · dated by the video' : '') + ' · ' + esc(it.c.refs.replace(/ tracker(, shown right| \d+)/g, " tracker")) + '</div></div></div>'
     ).join("") + '</div>';
   }
   $("#list").innerHTML = h || '<p class="empty">Nothing yet by this date.</p>';
@@ -1790,7 +1787,7 @@ $("#play").addEventListener("click", () => {
 const total = p => VIDEOS.filter(v => v.p === p).length;
 $("#hed").textContent = "Asmongold has posted " + total("hasan") + " videos naming Hasan Piker since " + MON[first.getMonth()] + " " + first.getFullYear() + ", and " + (total("fuentes") === 1 ? "one" : total("fuentes")) + " naming Nick Fuentes";
 $("#srcs").innerHTML = "Claims trackers: " + SOURCES.map(s => '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + '</a>').join(", ") + ".";
-$("#foot").textContent = "Data as of Dec 13, 2026. " + VIDEOS.length + " videos from " + CHANNELS.length + " channels; " + CLAIMS.filter(c => c.kind !== "right").length + " distinct claims and " + CLAIMS.filter(c => c.kind === "right").length + " points shown right from three trackers. Titles are shown as posted.";
+$("#foot").textContent = "Data as of Dec 13, 2026. " + VIDEOS.length + " videos from " + CHANNELS.length + " channels; " + CLAIMS.filter(c => c.kind !== "right").length + " distinct claims and " + CLAIMS.filter(c => c.kind === "right").length + " points where a source shows someone was right, from three trackers. Titles are shown as posted.";
 
 const ro = new ResizeObserver(draw); ro.observe(svg);
 render();
