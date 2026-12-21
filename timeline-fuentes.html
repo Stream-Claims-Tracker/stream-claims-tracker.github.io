@@ -79,9 +79,25 @@ footer{color:var(--mute);font-size:13px;padding-top:28px;padding-bottom:40px}
 .sct .in{max-width:1240px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:8px 22px;flex-wrap:wrap}
 .sct .brand{font:700 20px/1.2 Georgia,"Times New Roman",serif;color:var(--s-ink);text-decoration:none;white-space:nowrap}
 .sct .brand i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-left:3px;vertical-align:2px}
-.sct nav{display:flex;gap:4px 16px;overflow-x:auto;scrollbar-width:none;max-width:100%}
-.sct nav a{color:var(--s-mute);text-decoration:none;white-space:nowrap;padding:6px 0;border-bottom:2px solid transparent;display:inline-flex;align-items:center;gap:6px}
-.sct nav a.here{color:var(--s-ink);font-weight:600;border-bottom-color:var(--s-ink)}
+.sct nav.top{display:flex;flex-wrap:wrap;gap:2px 22px;font-size:16px;max-width:100%}
+.sct nav a{color:var(--s-mute);text-decoration:none;white-space:nowrap;padding:8px 0;border-bottom:3px solid transparent;display:inline-flex;align-items:center;gap:6px}
+.sct nav a:hover{color:var(--s-ink)}
+.sct nav a.here{color:var(--s-ink);font-weight:700;border-bottom-color:var(--s-ink)}
+.sct .tlsub{border-top:1px solid var(--s-line)}
+.sct .tlsub nav{max-width:1240px;margin:0 auto;padding:4px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:2px 16px;font-size:14.5px}
+.sct .tlsub nav a{padding:5px 0;border-bottom-width:2px}
+.sct .tlsub nav a.here{font-weight:600}
+.sct .sublab{font-weight:700;color:var(--s-ink)}
+.sct .moreon{max-width:1240px;margin:0 auto;padding:8px 20px 2px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font-size:14px}
+.sct .moreon span{display:inline-flex;align-items:center;gap:6px;color:var(--s-mute)}
+.sct .moreon a{border:1px solid var(--s-line);border-radius:999px;padding:3px 11px;text-decoration:none;color:var(--s-ink)}
+.sct .moreon a.here{background:var(--s-ink);color:var(--s-bg);border-color:var(--s-ink)}
+.sct .moreon .dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+.sct .moreon .dot.hasan{background:#b84a4f}.sct .moreon .dot.fuentes{background:#3f72ad}.sct .moreon .dot.asmon{background:#b08316}
+.sct-skip{position:absolute;left:-9999px;top:0;z-index:50;background:#fff;color:#23262b;padding:8px 14px}
+.sct-skip:focus{left:0}
+.totop{position:fixed;right:14px;bottom:14px;z-index:20;background:#23262b;color:#fff;text-decoration:none;font:600 14px/1.2 system-ui,sans-serif;padding:9px 15px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.totop[hidden]{display:none}
 .sct .dt{width:9px;height:9px;border-radius:50%;display:inline-block}
 .sct .nt{max-width:1240px;margin:0 auto;padding:0 20px 10px;color:var(--s-mute);font-size:13.5px}
 .sct .nt summary{cursor:pointer;width:max-content}
@@ -91,9 +107,11 @@ footer{color:var(--mute);font-size:13px;padding-top:28px;padding-bottom:40px}
 .sct .tabs a.on{background:var(--s-ink);color:var(--s-bg);border-color:var(--s-ink)}
 .sct .theme{margin-left:auto;font:inherit;font-size:14px;min-height:40px;padding:0 14px;border:1px solid var(--s-line);border-radius:999px;background:var(--s-bg);color:var(--s-ink);cursor:pointer}
 details.hw summary{cursor:pointer;color:inherit;opacity:.8}
-</style><div class="sct"><div class="in"><a class="brand" href="index.html">Stream Claims Tracker<i style="background:#b84a4f"></i><i style="background:#3f72ad"></i><i style="background:#b08316"></i></a><nav aria-label="Pages"><a href="index.html">Feed</a><a href="mentions-chart.html" class="here" aria-current="page">Charts</a><a href="overview.html">About</a></nav><button type="button" class="theme" id="theme">Dark mode</button></div><div class="tabs" role="navigation" aria-label="Charts"><a href="mentions-chart.html">Mentions by channel</a><a href="claims-status.html">Claims by status</a><a href="timeline.html">Claims: everyone</a><a href="timeline-hasan.html">Claims: Hasan&#x27;s side</a><a href="timeline-fuentes.html" class="on" aria-current="page">Claims: Fuentes&#x27;s side</a></div><details class="nt"><summary>About this site</summary><p>This site summarizes what Asmongold (Zach), Hasan Piker, Nick Fuentes and others said in videos and posts. A claim marked “not checked” is an allegation by the person named, not an established fact. A claim counts as checked only where a cited public source backs it or contradicts it. Timestamps come from YouTube auto captions, so wording can be off; follow the links to hear the words yourself.</p></details></div><script>(function(){var b=document.getElementById('theme');if(!b)return;var r=document.documentElement,m=window.matchMedia('(prefers-color-scheme: dark)');
+</style><a class="sct-skip" href="#tlmain">Skip to content</a><div class="sct" id="top"><div class="in"><a class="brand" href="index.html">Stream Claims Tracker<i style="background:#b84a4f"></i><i style="background:#3f72ad"></i><i style="background:#b08316"></i></a><nav class="top" aria-label="Site sections"><a href="index.html">Feed</a><a href="people.html">People</a><a href="overview.html">Trackers</a><a href="mentions-chart.html" class="here" aria-current="true">Charts</a></nav><button type="button" class="theme" id="theme">Dark mode</button></div><div class="tlsub"><nav aria-label="Charts pages"><span class="sublab">Charts:</span><a href="mentions-chart.html">Mentions by channel</a><a href="claims-status.html">Claims by status</a><a href="timeline.html">Timeline: everyone</a><a href="timeline-hasan.html">Timeline: Hasan&#x27;s side</a><a href="timeline-fuentes.html" class="here" aria-current="page">Timeline: Fuentes&#x27;s side</a></nav></div><nav class="moreon" aria-label="More on Nick Fuentes"><span><i class="dot fuentes"></i>More on Nick Fuentes:</span><a href="fuentes.html">Uploads and posts</a><a href="fuentes-tracker.html">Claims tracker</a><a href="timeline-fuentes.html" class="here" aria-current="page">Claims timeline</a><a href="index.html#show=fuentes">Claims in the feed</a></nav><details class="nt"><summary>About this site</summary><p>This site summarizes what Asmongold (Zach), Hasan Piker, Nick Fuentes and others said in videos and posts. A claim marked “not checked” is an allegation by the person named, not an established fact. A claim counts as checked only where a cited public source backs it or contradicts it. Timestamps come from YouTube auto captions, so wording can be off; follow the links to hear the words yourself.</p></details></div><span id="tlmain"></span><script>(function(){var b=document.getElementById('theme');if(!b)return;var r=document.documentElement,m=window.matchMedia('(prefers-color-scheme: dark)');
 function cur(){return r.dataset.theme||(m.matches?'dark':'light')}function lab(){b.textContent=cur()==='dark'?'Light mode':'Dark mode'}
-b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('sct-theme',n)}catch(e){}lab()});lab()})()</script>
+b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('sct-theme',n)}catch(e){}lab()});lab()})()</script><a href="#top" class="totop" id="totop" hidden>Back to top</a><script>(function(){var h=document.querySelector('header.site,.sct'),b=document.getElementById('totop');
+function fit(){if(h)document.documentElement.style.setProperty('--hh',h.offsetHeight+'px')}fit();addEventListener('resize',fit);
+if(b){var on=false;addEventListener('scroll',function(){var s=scrollY>900;if(s!==on){on=s;b.hidden=!s}},{passive:true});b.addEventListener('click',function(e){e.preventDefault();scrollTo(0,0);var a=h&&h.querySelector('a.brand');if(a)a.focus({preventScroll:true})})}})()</script>
 <header>
 <span class="tab">YouTube drama tracker</span>
 <h1 id="hed"></h1>

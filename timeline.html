@@ -79,9 +79,25 @@ footer{color:var(--mute);font-size:13px;padding-top:28px;padding-bottom:40px}
 .sct .in{max-width:1240px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:8px 22px;flex-wrap:wrap}
 .sct .brand{font:700 20px/1.2 Georgia,"Times New Roman",serif;color:var(--s-ink);text-decoration:none;white-space:nowrap}
 .sct .brand i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-left:3px;vertical-align:2px}
-.sct nav{display:flex;gap:4px 16px;overflow-x:auto;scrollbar-width:none;max-width:100%}
-.sct nav a{color:var(--s-mute);text-decoration:none;white-space:nowrap;padding:6px 0;border-bottom:2px solid transparent;display:inline-flex;align-items:center;gap:6px}
-.sct nav a.here{color:var(--s-ink);font-weight:600;border-bottom-color:var(--s-ink)}
+.sct nav.top{display:flex;flex-wrap:wrap;gap:2px 22px;font-size:16px;max-width:100%}
+.sct nav a{color:var(--s-mute);text-decoration:none;white-space:nowrap;padding:8px 0;border-bottom:3px solid transparent;display:inline-flex;align-items:center;gap:6px}
+.sct nav a:hover{color:var(--s-ink)}
+.sct nav a.here{color:var(--s-ink);font-weight:700;border-bottom-color:var(--s-ink)}
+.sct .tlsub{border-top:1px solid var(--s-line)}
+.sct .tlsub nav{max-width:1240px;margin:0 auto;padding:4px 20px;display:flex;flex-wrap:wrap;align-items:center;gap:2px 16px;font-size:14.5px}
+.sct .tlsub nav a{padding:5px 0;border-bottom-width:2px}
+.sct .tlsub nav a.here{font-weight:600}
+.sct .sublab{font-weight:700;color:var(--s-ink)}
+.sct .moreon{max-width:1240px;margin:0 auto;padding:8px 20px 2px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;font-size:14px}
+.sct .moreon span{display:inline-flex;align-items:center;gap:6px;color:var(--s-mute)}
+.sct .moreon a{border:1px solid var(--s-line);border-radius:999px;padding:3px 11px;text-decoration:none;color:var(--s-ink)}
+.sct .moreon a.here{background:var(--s-ink);color:var(--s-bg);border-color:var(--s-ink)}
+.sct .moreon .dot{width:9px;height:9px;border-radius:50%;display:inline-block}
+.sct .moreon .dot.hasan{background:#b84a4f}.sct .moreon .dot.fuentes{background:#3f72ad}.sct .moreon .dot.asmon{background:#b08316}
+.sct-skip{position:absolute;left:-9999px;top:0;z-index:50;background:#fff;color:#23262b;padding:8px 14px}
+.sct-skip:focus{left:0}
+.totop{position:fixed;right:14px;bottom:14px;z-index:20;background:#23262b;color:#fff;text-decoration:none;font:600 14px/1.2 system-ui,sans-serif;padding:9px 15px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.2)}
+.totop[hidden]{display:none}
 .sct .dt{width:9px;height:9px;border-radius:50%;display:inline-block}
 .sct .nt{max-width:1240px;margin:0 auto;padding:0 20px 10px;color:var(--s-mute);font-size:13.5px}
 .sct .nt summary{cursor:pointer;width:max-content}
@@ -91,13 +107,15 @@ footer{color:var(--mute);font-size:13px;padding-top:28px;padding-bottom:40px}
 .sct .tabs a.on{background:var(--s-ink);color:var(--s-bg);border-color:var(--s-ink)}
 .sct .theme{margin-left:auto;font:inherit;font-size:14px;min-height:40px;padding:0 14px;border:1px solid var(--s-line);border-radius:999px;background:var(--s-bg);color:var(--s-ink);cursor:pointer}
 details.hw summary{cursor:pointer;color:inherit;opacity:.8}
-</style><div class="sct"><div class="in"><a class="brand" href="index.html">Stream Claims Tracker<i style="background:#b84a4f"></i><i style="background:#3f72ad"></i><i style="background:#b08316"></i></a><nav aria-label="Pages"><a href="index.html">Feed</a><a href="mentions-chart.html" class="here" aria-current="page">Charts</a><a href="overview.html">About</a></nav><button type="button" class="theme" id="theme">Dark mode</button></div><div class="tabs" role="navigation" aria-label="Charts"><a href="mentions-chart.html">Mentions by channel</a><a href="claims-status.html">Claims by status</a><a href="timeline.html" class="on" aria-current="page">Claims: everyone</a><a href="timeline-hasan.html">Claims: Hasan&#x27;s side</a><a href="timeline-fuentes.html">Claims: Fuentes&#x27;s side</a></div><details class="nt"><summary>About this site</summary><p>This site summarizes what Asmongold (Zach), Hasan Piker, Nick Fuentes and others said in videos and posts. A claim marked “not checked” is an allegation by the person named, not an established fact. A claim counts as checked only where a cited public source backs it or contradicts it. Timestamps come from YouTube auto captions, so wording can be off; follow the links to hear the words yourself.</p></details></div><script>(function(){var b=document.getElementById('theme');if(!b)return;var r=document.documentElement,m=window.matchMedia('(prefers-color-scheme: dark)');
+</style><a class="sct-skip" href="#tlmain">Skip to content</a><div class="sct" id="top"><div class="in"><a class="brand" href="index.html">Stream Claims Tracker<i style="background:#b84a4f"></i><i style="background:#3f72ad"></i><i style="background:#b08316"></i></a><nav class="top" aria-label="Site sections"><a href="index.html">Feed</a><a href="people.html">People</a><a href="overview.html">Trackers</a><a href="mentions-chart.html" class="here" aria-current="true">Charts</a></nav><button type="button" class="theme" id="theme">Dark mode</button></div><div class="tlsub"><nav aria-label="Charts pages"><span class="sublab">Charts:</span><a href="mentions-chart.html">Mentions by channel</a><a href="claims-status.html">Claims by status</a><a href="timeline.html" class="here" aria-current="page">Timeline: everyone</a><a href="timeline-hasan.html">Timeline: Hasan&#x27;s side</a><a href="timeline-fuentes.html">Timeline: Fuentes&#x27;s side</a></nav></div><details class="nt"><summary>About this site</summary><p>This site summarizes what Asmongold (Zach), Hasan Piker, Nick Fuentes and others said in videos and posts. A claim marked “not checked” is an allegation by the person named, not an established fact. A claim counts as checked only where a cited public source backs it or contradicts it. Timestamps come from YouTube auto captions, so wording can be off; follow the links to hear the words yourself.</p></details></div><span id="tlmain"></span><script>(function(){var b=document.getElementById('theme');if(!b)return;var r=document.documentElement,m=window.matchMedia('(prefers-color-scheme: dark)');
 function cur(){return r.dataset.theme||(m.matches?'dark':'light')}function lab(){b.textContent=cur()==='dark'?'Light mode':'Dark mode'}
-b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('sct-theme',n)}catch(e){}lab()});lab()})()</script>
+b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('sct-theme',n)}catch(e){}lab()});lab()})()</script><a href="#top" class="totop" id="totop" hidden>Back to top</a><script>(function(){var h=document.querySelector('header.site,.sct'),b=document.getElementById('totop');
+function fit(){if(h)document.documentElement.style.setProperty('--hh',h.offsetHeight+'px')}fit();addEventListener('resize',fit);
+if(b){var on=false;addEventListener('scroll',function(){var s=scrollY>900;if(s!==on){on=s;b.hidden=!s}},{passive:true});b.addEventListener('click',function(e){e.preventDefault();scrollTo(0,0);var a=h&&h.querySelector('a.brand');if(a)a.focus({preventScroll:true})})}})()</script>
 <header>
 <span class="tab">YouTube drama tracker</span>
 <h1 id="hed">Asmongold's videos about Hasan Piker, month by month</h1>
-<details class="hw"><summary>How this chart works</summary><p class="dek" id="dek">Every Asmongold upload whose title names Hasan Piker or Nick Fuentes, plus the claims logged in the trackers. Drag the date to replay how it built up.</p></details>
+<details class="hw"><summary>How this chart works</summary><p class="dek" id="dek">Every Asmongold upload whose title or description names Hasan Piker or Nick Fuentes, plus the claims logged in the trackers. Drag the date to replay how it built up.</p></details>
 </header>
 <main>
 <div class="figs" id="figs"></div>
@@ -145,7 +163,7 @@ b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.data
 </section>
 <section>
 <details><summary>Where this comes from</summary><div class="panel">
-<p>Videos: a title search of every upload on the channels listed above, run Dec 13, 2026. A video counts once its title names the person, so videos that only mention them in the description or on screen are not here yet. That search is still running.</p>
+<p>Videos: a title search of every upload on the channels listed above, run Dec 13, 2026. A video counts once its title names the person. The description search from the same day adds the videos that name them only in the description; those are marked "named in the description", and some mention the person only in passing. Videos that show them only on screen are not here yet.</p>
 <p>Claims: rows from the three claims trackers, counted once each. A claim from a video is placed on the video's date; others on the date or month the source gives. A claim marked "not checked" is only what was said on stream.</p>
 <p id="srcs"></p>
 </div></details>
@@ -194,6 +212,14 @@ const CHANNELS = [
 ];
 const VIDEOS = [
 {
+"d": "2026-12-15",
+"ch": "@AsmongoldClips",
+"t": "GAMERS WON..",
+"p": "hasan",
+"id": "nu9lFyzkhHo",
+"w": "description"
+},
+{
 "d": "2026-12-12",
 "ch": "@AsmonTV",
 "t": "What the f*ck is Hasan doing..",
@@ -208,11 +234,67 @@ const VIDEOS = [
 "id": "BQhnPEVjh9Y"
 },
 {
+"d": "2026-12-05",
+"ch": "@AsmongoldClips",
+"t": "Holy f***ing sh*t..",
+"p": "hasan",
+"id": "mp_jXFRj9WM",
+"w": "description"
+},
+{
+"d": "2026-12-01",
+"ch": "@AsmongoldClips",
+"t": "GTA 6 is exposing ALL of them..",
+"p": "hasan",
+"id": "rR-VFGuL_GA",
+"w": "description"
+},
+{
+"d": "2026-11-29",
+"ch": "@AsmonTV",
+"t": "This is absolute madness..",
+"p": "hasan",
+"id": "KvlOR5Ljupk",
+"w": "description"
+},
+{
+"d": "2026-11-28",
+"ch": "@AsmonTV",
+"t": "GTA 6 just started a war..",
+"p": "hasan",
+"id": "pVgfdOXrBZ0",
+"w": "description"
+},
+{
+"d": "2026-11-09",
+"ch": "@AsmongoldClips",
+"t": "He's not laughing anymore..",
+"p": "hasan",
+"id": "18Acsgimb4g",
+"w": "description"
+},
+{
+"d": "2026-11-07",
+"ch": "@AsmonTV",
+"t": "People are not ready for this..",
+"p": "fuentes",
+"id": "XImWni4ZzGI",
+"w": "description"
+},
+{
 "d": "2026-11-06",
 "ch": "@AsmonTV",
 "t": "Hasan picked the wrong fight..",
 "p": "hasan",
 "id": "5M4jevbw3Yg"
+},
+{
+"d": "2026-10-29",
+"ch": "@AsmonTV",
+"t": "People already found the clips..",
+"p": "hasan",
+"id": "Tj0vv9dFfyI",
+"w": "description"
 },
 {
 "d": "2026-10-20",
@@ -222,11 +304,27 @@ const VIDEOS = [
 "id": "WYdCf2JQmlU"
 },
 {
+"d": "2026-10-09",
+"ch": "@AsmongoldClips",
+"t": "It's all crashing down..",
+"p": "hasan",
+"id": "5s7T8bU8xHI",
+"w": "description"
+},
+{
 "d": "2026-09-30",
 "ch": "@AsmonTV",
 "t": "Hasan tried to dig up dirt on me..",
 "p": "hasan",
 "id": "NOAUw3Fw7qc"
+},
+{
+"d": "2026-09-25",
+"ch": "@AsmongoldClips",
+"t": "There is no f*cking way..",
+"p": "hasan",
+"id": "h2IzJU0q8nA",
+"w": "description"
 },
 {
 "d": "2026-09-19",
@@ -250,11 +348,83 @@ const VIDEOS = [
 "id": "Ii-MrYDbKt8"
 },
 {
+"d": "2026-08-31",
+"ch": "@AsmongoldClips",
+"t": "It's officially over for him...",
+"p": "hasan",
+"id": "vAAbK9NOc40",
+"w": "description"
+},
+{
 "d": "2026-08-26",
 "ch": "@AsmonTV",
 "t": "It is actually the end of Hasan Piker..",
 "p": "hasan",
 "id": "VeMMBdUA3pg"
+},
+{
+"d": "2026-08-25",
+"ch": "@AsmonTV",
+"t": "Everyone is abandoning him..",
+"p": "hasan",
+"id": "4UWnfadA54A",
+"w": "description"
+},
+{
+"d": "2026-08-23",
+"ch": "@AsmongoldClips",
+"t": "All hell just broke loose..",
+"p": "hasan",
+"id": "MZJcjgbUSXI",
+"w": "description"
+},
+{
+"d": "2026-08-05",
+"ch": "@AsmonTV",
+"t": "I never thought I'd see this..",
+"p": "fuentes",
+"id": "knC2M39A3ys",
+"w": "description"
+},
+{
+"d": "2026-08-03",
+"ch": "@AsmongoldClips",
+"t": "I actually can't believe this..",
+"p": "hasan",
+"id": "Rx-p9mcmwI8",
+"w": "description"
+},
+{
+"d": "2026-07-30",
+"ch": "@AsmongoldClips",
+"t": "It's so much worse than we thought..",
+"p": "hasan",
+"id": "OIoR1Unxo9E",
+"w": "description"
+},
+{
+"d": "2026-07-22",
+"ch": "@AsmongoldClips",
+"t": "What the f*ck is happening..",
+"p": "fuentes",
+"id": "qc94QLOn6PU",
+"w": "description"
+},
+{
+"d": "2026-07-21",
+"ch": "@AsmongoldClips",
+"t": "The great purge has begun..",
+"p": "hasan",
+"id": "Zn6pYv_1OR4",
+"w": "description"
+},
+{
+"d": "2026-07-14",
+"ch": "@AsmongoldClips",
+"t": "Holy f***ing sh*t..",
+"p": "hasan",
+"id": "ME7kHrupmKo",
+"w": "description"
 },
 {
 "d": "2026-07-12",
@@ -264,6 +434,14 @@ const VIDEOS = [
 "id": "6x-ab-AAz9I"
 },
 {
+"d": "2026-07-05",
+"ch": "@AsmonTV",
+"t": "I have to address this..",
+"p": "hasan",
+"id": "whKlHIaWM5k",
+"w": "description"
+},
+{
 "d": "2026-06-23",
 "ch": "@AsmonTV",
 "t": "Hasan just hit rock bottom..",
@@ -271,11 +449,51 @@ const VIDEOS = [
 "id": "Y1L6xtPnly4"
 },
 {
+"d": "2026-06-22",
+"ch": "@AsmonTV",
+"t": "This Is Disgusting",
+"p": "hasan",
+"id": "X5OeUqNwpSU",
+"w": "description"
+},
+{
+"d": "2026-06-14",
+"ch": "@AsmongoldClips",
+"t": "This instantly backfired..",
+"p": "hasan",
+"id": "1v0wgtcVY3M",
+"w": "description"
+},
+{
+"d": "2026-06-08",
+"ch": "@AsmongoldClips",
+"t": "HE GOT CAUGHT..",
+"p": "hasan",
+"id": "R9JECJYttPo",
+"w": "description"
+},
+{
+"d": "2026-06-01",
+"ch": "@AsmongoldClips",
+"t": "NO ONE SAW THIS COMING..",
+"p": "hasan",
+"id": "Jmanmgm_QVw",
+"w": "description"
+},
+{
 "d": "2026-05-29",
 "ch": "@AsmonTV",
 "t": "Hasan just made the biggest mistake of his career",
 "p": "hasan",
 "id": "hGJ4epxBJxw"
+},
+{
+"d": "2026-05-29",
+"ch": "@AsmongoldClips",
+"t": "IT'S FINALLY OVER..",
+"p": "hasan",
+"id": "TKR0zdebCeY",
+"w": "description"
 },
 {
 "d": "2026-05-28",
@@ -299,11 +517,67 @@ const VIDEOS = [
 "id": "mg5pRSUJK-E"
 },
 {
+"d": "2026-05-24",
+"ch": "@AsmongoldClips",
+"t": "oh.. my.. god...",
+"p": "hasan",
+"id": "NGAgdqsCKAw",
+"w": "description"
+},
+{
+"d": "2026-05-20",
+"ch": "@AsmongoldClips",
+"t": "I have to address this..",
+"p": "hasan",
+"id": "jg0279hVYJE",
+"w": "description"
+},
+{
+"d": "2026-05-15",
+"ch": "@AsmonTV",
+"t": "He knows it’s over..",
+"p": "fuentes",
+"id": "Ss_MLPHhKDo",
+"w": "description"
+},
+{
+"d": "2026-05-14",
+"ch": "@AsmonTV",
+"t": "His entire movement just collapsed..",
+"p": "fuentes",
+"id": "ggbsyzlvNdU",
+"w": "description"
+},
+{
+"d": "2026-05-12",
+"ch": "@AsmongoldClips",
+"t": "I used to pray for times like this..",
+"p": "hasan",
+"id": "zPwc2zxySss",
+"w": "description"
+},
+{
 "d": "2026-04-30",
 "ch": "@AsmongoldClips",
 "t": "Nick Fuentes is going viral after this",
 "p": "fuentes",
 "id": "ClR5gpdOYpc"
+},
+{
+"d": "2026-04-30",
+"ch": "@AsmongoldClips",
+"t": "The whole internet called his as* out..",
+"p": "hasan",
+"id": "MmgyNcdTPq4",
+"w": "description"
+},
+{
+"d": "2026-04-07",
+"ch": "@AsmongoldClips",
+"t": "WHAT THE F*CK IS THIS?!",
+"p": "hasan",
+"id": "ZZQ-zO9Q81M",
+"w": "description"
 },
 {
 "d": "2026-04-01",
@@ -313,11 +587,115 @@ const VIDEOS = [
 "id": "coTuEE0OGUk"
 },
 {
+"d": "2026-03-22",
+"ch": "@AsmongoldClips",
+"t": "This instantly backfired..",
+"p": "hasan",
+"id": "sBTjO31jebs",
+"w": "description"
+},
+{
+"d": "2026-03-21",
+"ch": "@AsmongoldClips",
+"t": "This might be it..",
+"p": "hasan",
+"id": "oZ_9albczPc",
+"w": "description"
+},
+{
+"d": "2026-03-16",
+"ch": "@AsmongoldClips",
+"t": "Iran just hit rock bottom...",
+"p": "hasan",
+"id": "DQeOPw2VF9M",
+"w": "description"
+},
+{
+"d": "2026-03-13",
+"ch": "@AsmongoldClips",
+"t": "Holy f***ing sh*t..",
+"p": "hasan",
+"id": "mnQprvqegLI",
+"w": "description"
+},
+{
+"d": "2026-03-11",
+"ch": "@AsmongoldClips",
+"t": "Karma is a b*tch..",
+"p": "hasan",
+"id": "MM9aPzTeR6o",
+"w": "description"
+},
+{
+"d": "2026-02-20",
+"ch": "@AsmongoldClips",
+"t": "Oh my f***ing god..",
+"p": "hasan",
+"id": "mnMbxuEPwiU",
+"w": "description"
+},
+{
+"d": "2026-02-16",
+"ch": "@AsmongoldClips",
+"t": "Holy f***ing sh*t..",
+"p": "hasan",
+"id": "3nqryeIpDTw",
+"w": "description"
+},
+{
+"d": "2026-02-11",
+"ch": "@AsmongoldClips",
+"t": "Oh.. my.. god...",
+"p": "hasan",
+"id": "eQvqjO9vzVA",
+"w": "description"
+},
+{
+"d": "2026-01-31",
+"ch": "@AsmongoldClips",
+"t": "This is the worst thing that's ever happened to me..",
+"p": "hasan",
+"id": "u395Y4-dJVY",
+"w": "description"
+},
+{
+"d": "2026-01-21",
+"ch": "@AsmongoldClips",
+"t": "THERE IS NO F***ING WAY...",
+"p": "hasan",
+"id": "rY9I9ecv-FY",
+"w": "description"
+},
+{
 "d": "2026-01-19",
 "ch": "@AsmongoldClips",
 "t": "Hasan has hit rock bottom..",
 "p": "hasan",
 "id": "6wpZBvtZLcs"
+},
+{
+"d": "2026-01-14",
+"ch": "@AsmongoldClips",
+"t": "HOLY F***ING SH*T..",
+"p": "hasan",
+"id": "vA_g_7ggyiw",
+"w": "description"
+},
+{
+"d": "2026-01-11",
+"ch": "@AsmongoldClips",
+"t": "I woke up to this..",
+"p": "hasan",
+"id": "BBG-AwT_LH0",
+"w": "description"
+},
+{
+"d": "2026-01-10",
+"ch": "@AsmongoldClips",
+"t": "It's all crashing down..",
+"p": "hasan",
+"id": "lvWKs-2z4hY",
+"w": "description"
 },
 {
 "d": "2026-01-08",
@@ -327,11 +705,115 @@ const VIDEOS = [
 "id": "soFe3E33xT4"
 },
 {
+"d": "2026-01-05",
+"ch": "@AsmongoldClips",
+"t": "IT'S FINALLY OVER..",
+"p": "hasan",
+"id": "81MrUxWjwjA",
+"w": "description"
+},
+{
+"d": "2026-01-03",
+"ch": "@AsmongoldClips",
+"t": "Something insane happened today..",
+"p": "hasan",
+"id": "1onxG0yV2UE",
+"w": "description"
+},
+{
+"d": "2025-12-30",
+"ch": "@AsmongoldClips",
+"t": "She got caught in 4K..",
+"p": "hasan",
+"id": "w1xFWrbGxlc",
+"w": "description"
+},
+{
 "d": "2025-12-29",
 "ch": "@AsmonTV",
 "t": "Hasan has hit rock bottom..",
 "p": "hasan",
 "id": "-nmE0iCbP1Y"
+},
+{
+"d": "2025-12-27",
+"ch": "@AsmongoldClips",
+"t": "Jesus Christ, this is sad..",
+"p": "hasan",
+"id": "HFiCPfk5FIQ",
+"w": "description"
+},
+{
+"d": "2025-12-27",
+"ch": "@AsmongoldClips",
+"t": "Joe Rogan just dropped a nuke..",
+"p": "fuentes",
+"id": "5nhcMx9XJ7Y",
+"w": "description"
+},
+{
+"d": "2025-12-24",
+"ch": "@AsmongoldClips",
+"t": "People found another clip..",
+"p": "hasan",
+"id": "pPPyIKmMwHc",
+"w": "description"
+},
+{
+"d": "2025-12-22",
+"ch": "@AsmongoldClips",
+"t": "He is finished...",
+"p": "hasan",
+"id": "qAGguG9-JeE",
+"w": "description"
+},
+{
+"d": "2025-12-21",
+"ch": "@AsmonTV",
+"t": "Congressman just leaked the truth..",
+"p": "hasan",
+"id": "KT2u0Fp3hQg",
+"w": "description"
+},
+{
+"d": "2025-12-20",
+"ch": "@AsmongoldClips",
+"t": "THIS IS F**KING INSANE..",
+"p": "hasan",
+"id": "x-d8YXHfT6E",
+"w": "description"
+},
+{
+"d": "2025-12-17",
+"ch": "@AsmongoldClips",
+"t": "Ok, she's 100% f*cked now..",
+"p": "hasan",
+"id": "4fNe_bNvsYI",
+"w": "description"
+},
+{
+"d": "2025-12-16",
+"ch": "@AsmongoldClips",
+"t": "I Didn't Want to Talk About This..",
+"p": "hasan",
+"id": "d8HYy7rt4CE",
+"w": "description"
+},
+{
+"d": "2025-12-14",
+"ch": "@AsmongoldClips",
+"t": "Holy f***ing sh*t..",
+"p": "hasan",
+"id": "Gmrjh_ugJk4",
+"w": "description"
+},
+{
+"d": "2025-12-14",
+"ch": "@AsmongoldClips",
+"t": "I used to pray for times like this..",
+"p": "hasan",
+"id": "2RxeHriSDe0",
+"w": "description"
 },
 {
 "d": "2025-12-12",
@@ -341,11 +823,51 @@ const VIDEOS = [
 "id": "0SSZadltQw4"
 },
 {
+"d": "2025-12-12",
+"ch": "@AsmongoldClips",
+"t": "This is so f**king pathetic..",
+"p": "hasan",
+"id": "2CfYPMbAPeE",
+"w": "description"
+},
+{
+"d": "2025-12-06",
+"ch": "@AsmongoldClips",
+"t": "Pokimane mods turn against her..",
+"p": "hasan",
+"id": "jpZ4KLiW_S4",
+"w": "description"
+},
+{
+"d": "2025-12-05",
+"ch": "@AsmongoldClips",
+"t": "He has crossed the last line.",
+"p": "hasan",
+"id": "AWFDRqWETmo",
+"w": "description"
+},
+{
+"d": "2025-12-04",
+"ch": "@AsmongoldClips",
+"t": "We need to talk about this..",
+"p": "hasan",
+"id": "N18PKm0tXNA",
+"w": "description"
+},
+{
 "d": "2025-12-03",
 "ch": "@AsmongoldClips",
 "t": "Hasan is going viral again..",
 "p": "hasan",
 "id": "lF73mT6jJjc"
+},
+{
+"d": "2025-11-30",
+"ch": "@AsmongoldClips",
+"t": "It's all crashing down..",
+"p": "hasan",
+"id": "o8w5gi4PUiA",
+"w": "description"
 },
 {
 "d": "2025-11-24",
@@ -355,11 +877,91 @@ const VIDEOS = [
 "id": "i1C2O6dFloU"
 },
 {
+"d": "2025-11-20",
+"ch": "@AsmongoldClips",
+"t": "Roach of the Year..",
+"p": "hasan",
+"id": "CTHkTf-cNdc",
+"w": "description"
+},
+{
+"d": "2025-11-17",
+"ch": "@AsmongoldClips",
+"t": "Trump's response is blowing up..",
+"p": "fuentes",
+"id": "wzv0J60N0gw",
+"w": "description"
+},
+{
+"d": "2025-11-16",
+"ch": "@AsmongoldClips",
+"t": "YOUTUBE IS WILD FOR THIS..",
+"p": "hasan",
+"id": "1D-70IBbrac",
+"w": "description"
+},
+{
 "d": "2025-11-14",
 "ch": "@AsmongoldClips",
 "t": "Hasan will never recover from this..",
 "p": "hasan",
 "id": "Tn20-ME9fQ4"
+},
+{
+"d": "2025-11-13",
+"ch": "@AsmongoldClips",
+"t": "WHO THE F*CK MADE THIS?!",
+"p": "hasan",
+"id": "_RRDIAdEJi0",
+"w": "description"
+},
+{
+"d": "2025-11-11",
+"ch": "@AsmongoldClips",
+"t": "Holy f***ing sh*t..",
+"p": "hasan",
+"id": "DmlwtwmnIvY",
+"w": "description"
+},
+{
+"d": "2025-11-06",
+"ch": "@AsmongoldClips",
+"t": "Huge youtuber just nuked her career..",
+"p": "hasan",
+"id": "InOlkxnohjo",
+"w": "description"
+},
+{
+"d": "2025-11-05",
+"ch": "@AsmongoldClips",
+"t": "People have found the receipts..",
+"p": "hasan",
+"id": "7eDChwIiJjM",
+"w": "description"
+},
+{
+"d": "2025-11-04",
+"ch": "@AsmongoldClips",
+"t": "F*ck it, I'm posting it..",
+"p": "hasan",
+"id": "K6Nl9V7Wk3w",
+"w": "description"
+},
+{
+"d": "2025-11-02",
+"ch": "@AsmongoldClips",
+"t": "Now I've seen it all..",
+"p": "hasan",
+"id": "TG2fd2pffKM",
+"w": "description"
+},
+{
+"d": "2025-11-01",
+"ch": "@AsmongoldClips",
+"t": "People are freaking out now..",
+"p": "hasan",
+"id": "6hm_7oq9Yks",
+"w": "description"
 },
 {
 "d": "2025-10-31",
@@ -369,11 +971,99 @@ const VIDEOS = [
 "id": "LY90-tEmTX0"
 },
 {
+"d": "2025-10-30",
+"ch": "@AsmongoldClips",
+"t": "It finally happened..",
+"p": "hasan",
+"id": "le_jZyy4uug",
+"w": "description"
+},
+{
+"d": "2025-10-30",
+"ch": "@AsmongoldClips",
+"t": "This is going viral now..",
+"p": "hasan",
+"id": "foS-nhQEAB8",
+"w": "description"
+},
+{
+"d": "2025-10-29",
+"ch": "@AsmonTV",
+"t": "NO ONE SAW THIS COMING..",
+"p": "fuentes",
+"id": "z1k-jCJegWc",
+"w": "description"
+},
+{
+"d": "2025-10-29",
+"ch": "@AsmongoldClips",
+"t": "Holy f***ing sh*t..",
+"p": "hasan",
+"id": "_XhWdzNqa2M",
+"w": "description"
+},
+{
+"d": "2025-10-25",
+"ch": "@AsmongoldClips",
+"t": "EVERYONE SAW THIS COMING..",
+"p": "hasan",
+"id": "ijja1LN5pIo",
+"w": "description"
+},
+{
+"d": "2025-10-24",
+"ch": "@AsmongoldClips",
+"t": "THERE IS NO F**KING WAY..",
+"p": "hasan",
+"id": "DniVwTqR9cE",
+"w": "description"
+},
+{
+"d": "2025-10-24",
+"ch": "@AsmongoldClips",
+"t": "Ludwig is getting cancelled..",
+"p": "hasan",
+"id": "7AUAbZdsXck",
+"w": "description"
+},
+{
 "d": "2025-10-23",
 "ch": "@AsmongoldClips",
 "t": "He just ended Hasan's career..",
 "p": "hasan",
 "id": "uaw5j-0HSEs"
+},
+{
+"d": "2025-10-23",
+"ch": "@AsmongoldClips",
+"t": "THE #1 SONG IN THE WORLD",
+"p": "hasan",
+"id": "T3cTdT5HwNM",
+"w": "description"
+},
+{
+"d": "2025-10-22",
+"ch": "@AsmongoldClips",
+"t": "NO ONE SAW THIS COMING",
+"p": "hasan",
+"id": "5tU8iix9pH8",
+"w": "description"
+},
+{
+"d": "2025-10-22",
+"ch": "@AsmongoldClips",
+"t": "JESUS CHRIST",
+"p": "hasan",
+"id": "uSCnMz3P38w",
+"w": "description"
+},
+{
+"d": "2025-10-20",
+"ch": "@AsmongoldClips",
+"t": "Pokimane f*cked up even worse..",
+"p": "hasan",
+"id": "xkwNXZ-HI18",
+"w": "description"
 },
 {
 "d": "2025-10-19",
@@ -383,6 +1073,14 @@ const VIDEOS = [
 "id": "kTP_0peOHiE"
 },
 {
+"d": "2025-10-17",
+"ch": "@AsmongoldClips",
+"t": "It's over..",
+"p": "hasan",
+"id": "BokyTbUzRKY",
+"w": "description"
+},
+{
 "d": "2025-10-16",
 "ch": "@AsmonTV",
 "t": "Hasan crossed the last line.",
@@ -390,11 +1088,179 @@ const VIDEOS = [
 "id": "iR9Ek5_NN5E"
 },
 {
+"d": "2025-10-16",
+"ch": "@AsmongoldClips",
+"t": "You just can't make this up..",
+"p": "hasan",
+"id": "hz8wo-1f0Sw",
+"w": "description"
+},
+{
+"d": "2025-10-16",
+"ch": "@AsmongoldClips",
+"t": "Ladies and gentlemen, we got him..",
+"p": "hasan",
+"id": "cLZyL6GoDv8",
+"w": "description"
+},
+{
+"d": "2025-10-15",
+"ch": "@AsmongoldClips",
+"t": "ARE YOU F*CKING KIDDING ME?!",
+"p": "hasan",
+"id": "fWg7iDUwk0s",
+"w": "description"
+},
+{
+"d": "2025-10-15",
+"ch": "@AsmongoldClips",
+"t": "THIS KEEPS GETTING WORSE..",
+"p": "hasan",
+"id": "QuVZ015dU0g",
+"w": "description"
+},
+{
+"d": "2025-10-14",
+"ch": "@AsmongoldClips",
+"t": "NO ONE SAW THIS COMING..",
+"p": "hasan",
+"id": "S6aV5dkHJ6E",
+"w": "description"
+},
+{
+"d": "2025-10-14",
+"ch": "@AsmongoldClips",
+"t": "It's actually over..",
+"p": "hasan",
+"id": "zxUlZEdPStc",
+"w": "description"
+},
+{
+"d": "2025-10-13",
+"ch": "@AsmongoldClips",
+"t": "Pokimane f*cked up real bad..",
+"p": "hasan",
+"id": "Lk9MRKCCYa4",
+"w": "description"
+},
+{
+"d": "2025-10-12",
+"ch": "@AsmongoldClips",
+"t": "Holy f***ing sh*t..",
+"p": "hasan",
+"id": "kQyBiRbJQ4Q",
+"w": "description"
+},
+{
+"d": "2025-10-09",
+"ch": "@AsmongoldClips",
+"t": "THIS IS F**KING INSANE..",
+"p": "hasan",
+"id": "hwxT1ZjztVI",
+"w": "description"
+},
+{
+"d": "2025-10-09",
+"ch": "@AsmongoldClips",
+"t": "There's no f**king way..",
+"p": "hasan",
+"id": "s9od9BNWHKA",
+"w": "description"
+},
+{
 "d": "2025-10-08",
 "ch": "@AsmonTV",
 "t": "Hasan was FORCED to address this..",
 "p": "hasan",
 "id": "6f90P86S1PQ"
+},
+{
+"d": "2025-10-08",
+"ch": "@AsmongoldClips",
+"t": "EVERYONE is talking about this..",
+"p": "hasan",
+"id": "HXxDUD-zFgc",
+"w": "description"
+},
+{
+"d": "2025-10-08",
+"ch": "@AsmongoldClips",
+"t": "What in the actual f*ck..",
+"p": "hasan",
+"id": "XdqS3ZvRlvQ",
+"w": "description"
+},
+{
+"d": "2025-08-28",
+"ch": "@AsmongoldClips",
+"t": "ARE YOU F*CKING KIDDING ME?!",
+"p": "hasan",
+"id": "jMQKgPCLoVA",
+"w": "description"
+},
+{
+"d": "2025-08-17",
+"ch": "@AsmongoldClips",
+"t": "THIS IS F**KING INSANE..",
+"p": "hasan",
+"id": "X8aVvH-Bqeo",
+"w": "description"
+},
+{
+"d": "2025-08-15",
+"ch": "@AsmongoldClips",
+"t": "F*ck it, I'm saying it..",
+"p": "hasan",
+"id": "qmgGgJj4uHo",
+"w": "description"
+},
+{
+"d": "2025-08-10",
+"ch": "@AsmongoldClips",
+"t": "She is going viral..",
+"p": "hasan",
+"id": "JkpjrB0TjFw",
+"w": "description"
+},
+{
+"d": "2025-08-03",
+"ch": "@AsmonTV",
+"t": "This crashout was insane",
+"p": "fuentes",
+"id": "hOV1N976bTI",
+"w": "description"
+},
+{
+"d": "2025-07-31",
+"ch": "@AsmongoldClips",
+"t": "Now he f*cking lost it..",
+"p": "hasan",
+"id": "Dh_RZX0tHFo",
+"w": "description"
+},
+{
+"d": "2025-07-23",
+"ch": "@AsmongoldClips",
+"t": "If I speak I'm in big trouble..",
+"p": "hasan",
+"id": "EkSq9BZU-vc",
+"w": "description"
+},
+{
+"d": "2025-07-15",
+"ch": "@AsmongoldClips",
+"t": "You get what you f***ing deserve..",
+"p": "hasan",
+"id": "znjT4YtIB7k",
+"w": "description"
+},
+{
+"d": "2025-07-12",
+"ch": "@AsmongoldClips",
+"t": "This is so f**king pathetic..",
+"p": "hasan",
+"id": "jdcc-d-2pIo",
+"w": "description"
 },
 {
 "d": "2025-07-06",
@@ -411,11 +1277,51 @@ const VIDEOS = [
 "id": "bAv4TQKEVvM"
 },
 {
+"d": "2025-07-04",
+"ch": "@AsmongoldClips",
+"t": "This is f**king ridiculous..",
+"p": "hasan",
+"id": "Hoxn0j6_w4U",
+"w": "description"
+},
+{
 "d": "2025-07-03",
 "ch": "@AsmongoldClips",
 "t": "Hasan has f**king lost it..",
 "p": "hasan",
 "id": "2dIl-zTkQRQ"
+},
+{
+"d": "2025-07-02",
+"ch": "@AsmongoldClips",
+"t": "They leaked his logs..",
+"p": "hasan",
+"id": "19BvMOmeELM",
+"w": "description"
+},
+{
+"d": "2025-06-30",
+"ch": "@AsmongoldClips",
+"t": "He's going to jail..",
+"p": "hasan",
+"id": "CIS-2ldXHgc",
+"w": "description"
+},
+{
+"d": "2025-06-29",
+"ch": "@AsmongoldClips",
+"t": "Things are not looking good..",
+"p": "hasan",
+"id": "Crl46nub3RQ",
+"w": "description"
+},
+{
+"d": "2025-06-21",
+"ch": "@AsmongoldClips",
+"t": "Jesus Christ, I actually broke him..",
+"p": "hasan",
+"id": "VjJeA2mmnxk",
+"w": "description"
 },
 {
 "d": "2025-06-17",
@@ -425,11 +1331,35 @@ const VIDEOS = [
 "id": "Le9uP_njkB8"
 },
 {
+"d": "2025-06-14",
+"ch": "@AsmongoldClips",
+"t": "What in the actual f*ck..",
+"p": "hasan",
+"id": "AdHIt0yDaOA",
+"w": "description"
+},
+{
 "d": "2025-06-12",
 "ch": "@AsmongoldClips",
 "t": "Hasan is under investigation..",
 "p": "hasan",
 "id": "RWUkV0Z2HbM"
+},
+{
+"d": "2025-06-11",
+"ch": "@AsmongoldClips",
+"t": "He's lost his f*cking mind..",
+"p": "hasan",
+"id": "7G0SYxU2Fu4",
+"w": "description"
+},
+{
+"d": "2025-06-10",
+"ch": "@AsmongoldClips",
+"t": "This might be it..",
+"p": "hasan",
+"id": "GQF-QVWXqAA",
+"w": "description"
 },
 {
 "d": "2025-06-09",
@@ -439,11 +1369,27 @@ const VIDEOS = [
 "id": "jNyhm5HI208"
 },
 {
+"d": "2025-06-04",
+"ch": "@AsmongoldClips",
+"t": "I f*cking knew this would happen..",
+"p": "hasan",
+"id": "F9yxOQCwcCc",
+"w": "description"
+},
+{
 "d": "2025-06-03",
 "ch": "@AsmongoldClips",
 "t": "Hasan f*cked up real bad..",
 "p": "hasan",
 "id": "Hi4kkTFJ4HI"
+},
+{
+"d": "2025-05-31",
+"ch": "@AsmongoldClips",
+"t": "I finally broke him..",
+"p": "hasan",
+"id": "L4ZKLgzMuWc",
+"w": "description"
 },
 {
 "d": "2025-05-25",
@@ -453,11 +1399,155 @@ const VIDEOS = [
 "id": "yZSzZYBETpQ"
 },
 {
+"d": "2025-05-24",
+"ch": "@AsmongoldClips",
+"t": "Now he really crossed the line..",
+"p": "hasan",
+"id": "LDzRWytb3T4",
+"w": "description"
+},
+{
+"d": "2025-05-23",
+"ch": "@AsmongoldClips",
+"t": "Jesus Christ, this is bad..",
+"p": "hasan",
+"id": "xQ0aIdc001c",
+"w": "description"
+},
+{
+"d": "2025-05-22",
+"ch": "@AsmongoldClips",
+"t": "This is going viral right now..",
+"p": "hasan",
+"id": "QfRAcfBMWPo",
+"w": "description"
+},
+{
+"d": "2025-05-20",
+"ch": "@AsmongoldClips",
+"t": "STOP WATCHING HIM RIGHT NOW!",
+"p": "hasan",
+"id": "rDUeyvJHQfg",
+"w": "description"
+},
+{
+"d": "2025-05-16",
+"ch": "@AsmongoldClips",
+"t": "There is no f*cking way..",
+"p": "hasan",
+"id": "voAcLnDpeZs",
+"w": "description"
+},
+{
+"d": "2025-05-13",
+"ch": "@AsmongoldClips",
+"t": "India hates him..",
+"p": "hasan",
+"id": "6A7JFrmLJGA",
+"w": "description"
+},
+{
+"d": "2025-05-12",
+"ch": "@AsmongoldClips",
+"t": "Everyone is talking about this..",
+"p": "hasan",
+"id": "fgKEz0P3UeA",
+"w": "description"
+},
+{
+"d": "2025-05-05",
+"ch": "@AsmongoldClips",
+"t": "This video is gonna get taken down..",
+"p": "hasan",
+"id": "tTjtG-mW3Go",
+"w": "description"
+},
+{
+"d": "2025-05-04",
+"ch": "@AsmongoldClips",
+"t": "Everyone should know about this..",
+"p": "hasan",
+"id": "G-CRX5aFhEk",
+"w": "description"
+},
+{
 "d": "2025-05-03",
 "ch": "@AsmonTV",
 "t": "Ethan vs Hasan: I watched the FULL debate..",
 "p": "hasan",
 "id": "5HRbcOIM340"
+},
+{
+"d": "2025-04-30",
+"ch": "@AsmonTV",
+"t": "How is this a real article??",
+"p": "hasan",
+"id": "Q4X7rolS5wk",
+"w": "description"
+},
+{
+"d": "2025-03-16",
+"ch": "@AsmongoldClips",
+"t": "It's Happening Again..",
+"p": "hasan",
+"id": "1xfuOEALSUw",
+"w": "description"
+},
+{
+"d": "2025-03-15",
+"ch": "@AsmongoldClips",
+"t": "I am in danger..",
+"p": "hasan",
+"id": "EDAGzq933N4",
+"w": "description"
+},
+{
+"d": "2025-03-06",
+"ch": "@AsmongoldClips",
+"t": "They actually banned him..",
+"p": "hasan",
+"id": "IXOR_vO1cPM",
+"w": "description"
+},
+{
+"d": "2025-03-05",
+"ch": "@AsmonTV",
+"t": "He crossed the line..",
+"p": "hasan",
+"id": "L-p79757y34",
+"w": "description"
+},
+{
+"d": "2025-03-03",
+"ch": "@AsmongoldClips",
+"t": "Twitch 100% getting shut down..",
+"p": "hasan",
+"id": "VqBUpXwMmSY",
+"w": "description"
+},
+{
+"d": "2025-03-01",
+"ch": "@AsmonTV",
+"t": "What the f*ck is Twitch doing..",
+"p": "hasan",
+"id": "9Oqp5_ZYLXs",
+"w": "description"
+},
+{
+"d": "2025-02-25",
+"ch": "@AsmonTV",
+"t": "This is f*cking brutal..",
+"p": "hasan",
+"id": "qaBEKxX_foU",
+"w": "description"
+},
+{
+"d": "2025-02-11",
+"ch": "@AsmongoldClips",
+"t": "what the f*ck is wrong with twitch..",
+"p": "hasan",
+"id": "W3OBR44nzIs",
+"w": "description"
 },
 {
 "d": "2025-02-09",
@@ -467,11 +1557,43 @@ const VIDEOS = [
 "id": "eYl8ByQd8RQ"
 },
 {
+"d": "2025-01-24",
+"ch": "@AsmongoldClips",
+"t": "Addressing The Allegations",
+"p": "hasan",
+"id": "jtl5yJ_2-Io",
+"w": "description"
+},
+{
 "d": "2024-12-01",
 "ch": "@AsmonTV",
 "t": "Hasan Piker on CNN",
 "p": "hasan",
 "id": "CY55zvR8l-k"
+},
+{
+"d": "2024-11-20",
+"ch": "@AsmongoldClips",
+"t": "Fox News just dropped a nuke..",
+"p": "hasan",
+"id": "rnmKblKh6AY",
+"w": "description"
+},
+{
+"d": "2024-11-18",
+"ch": "@AsmongoldClips",
+"t": "Twitch is a f**king circus..",
+"p": "hasan",
+"id": "1nue9hLT9gc",
+"w": "description"
+},
+{
+"d": "2024-11-14",
+"ch": "@AsmongoldClips",
+"t": "Addressing The Controversy...",
+"p": "hasan",
+"id": "5SNW4XApoWY",
+"w": "description"
 },
 {
 "d": "2024-07-28",
@@ -481,11 +1603,35 @@ const VIDEOS = [
 "id": "U8qXsBLHIV8"
 },
 {
+"d": "2024-05-14",
+"ch": "@AsmongoldClips",
+"t": "Twitch is officially cooked..",
+"p": "hasan",
+"id": "0plkevs29Ew",
+"w": "description"
+},
+{
+"d": "2024-05-03",
+"ch": "@AsmonTV",
+"t": "Elon’s Most Controversial Unban",
+"p": "fuentes",
+"id": "9nfOblRR-YE",
+"w": "description"
+},
+{
 "d": "2024-04-25",
 "ch": "@AsmonTV",
 "t": "Piers Morgan vs HasanAbi on Palestine-Israel / Asmongold Reacts",
 "p": "hasan",
 "id": "k1chm436FV8"
+},
+{
+"d": "2024-04-17",
+"ch": "@AsmongoldClips",
+"t": "This is so f*cking bad",
+"p": "hasan",
+"id": "FOWdoEksD9I",
+"w": "description"
 },
 {
 "d": "2024-04-01",
@@ -502,11 +1648,43 @@ const VIDEOS = [
 "id": "2kezmuHl8zg"
 },
 {
+"d": "2023-06-22",
+"ch": "@AsmongoldClips",
+"t": "twitch ceo just doesn't give a f**k",
+"p": "hasan",
+"id": "NsQyvDJcEJU",
+"w": "description"
+},
+{
 "d": "2023-05-06",
 "ch": "@AsmongoldClips",
 "t": "Asmon Reacts to the Bill Clinton Kid Interrupt Hasan's Protest",
 "p": "hasan",
 "id": "NpX6IhlxA7k"
+},
+{
+"d": "2022-06-16",
+"ch": "@AsmonTV",
+"t": "Wild Streamer Drama",
+"p": "hasan",
+"id": "VPTSzEV7-R0",
+"w": "description"
+},
+{
+"d": "2021-07-23",
+"ch": "@AsmonTV",
+"t": "Asmongold Talks with H3H3 About Blizzard & Twitch Drama",
+"p": "hasan",
+"id": "kV6XVzfBJq0",
+"w": "description"
+},
+{
+"d": "2020-12-01",
+"ch": "@AsmonTV",
+"t": "Asmongold Reacts to Twitch Rewind 2020",
+"p": "hasan",
+"id": "Be0C0Ub_5II",
+"w": "description"
 }
 ];
 const CLAIMS = [
@@ -1648,7 +2826,7 @@ function hideTip() { tip.style.display = "none"; pinned = null; }
 function tipFor(t) {
   if (t.dataset.v != null) {
     const o = svg._dots[+t.dataset.v], v = o.v;
-    return ['<div class="d">' + fmt(v.date) + ' · ' + esc(chName(v.ch)) + ' · about ' + esc(pn(v.p)) + '</div><a href="' + esc(vurl(v.id)) + '" target="_blank" rel="noopener">' + esc(v.t) + '</a>', o.X, o.Y];
+    return ['<div class="d">' + fmt(v.date) + ' · ' + esc(chName(v.ch)) + ' · about ' + esc(pn(v.p)) + (v.w === "description" ? ' · named in the description' : '') + '</div><a href="' + esc(vurl(v.id)) + '" target="_blank" rel="noopener">' + esc(v.t) + '</a>', o.X, o.Y];
   }
   if (t.dataset.c != null) {
     const o = svg._cms[+t.dataset.c], a = o.arr, c0 = a[0];
@@ -1684,7 +2862,7 @@ function list() {
     if (n++ >= 8) { h += '<p class="empty">Earlier months are on the chart. Drag the date back to list them.</p>'; break; }
     const d = new Date(Math.floor(k / 12), k % 12, 1);
     h += '<div class="month"><h3>' + fmt(d) + ' <span>· ' + arr.length + (arr.length === 1 ? ' item' : ' items') + '</span></h3>' + arr.map(it => it.k === "v"
-      ? '<div class="row"><i style="background:' + pc(it.v.p) + '"></i><div><a href="' + esc(vurl(it.v.id)) + '" target="_blank" rel="noopener">' + esc(it.v.t) + '</a><div class="m">' + fmt(it.v.date) + ' · ' + esc(chName(it.v.ch)) + '</div></div></div>'
+      ? '<div class="row"><i style="background:' + pc(it.v.p) + '"></i><div><a href="' + esc(vurl(it.v.id)) + '" target="_blank" rel="noopener">' + esc(it.v.t) + '</a><div class="m">' + fmt(it.v.date) + ' · ' + esc(chName(it.v.ch)) + (it.v.w === "description" ? ' · named in the description' : '') + '</div></div></div>'
       : '<div class="row"><i class="dm" style="background:' + (it.c.kind === "right" ? "var(--green)" : pc(it.c.about)) + '"></i><div>' + esc(it.c.text) + '<div class="m">' + esc(STATUS[it.c.status] || it.c.status) + ' · ' + esc(it.c.by) + (it.c.time ? ' at ' + esc(it.c.time) : '') + (it.c.prec === "year" ? ' · year only' : it.c.prec === "month" ? ' · month only' : it.c.prec === "video" ? ' · dated by the video' : '') + ' · ' + esc(it.c.refs.replace(/ tracker(, shown right| \d+)/g, " tracker")) + '</div></div></div>'
     ).join("") + '</div>';
   }
@@ -1787,7 +2965,7 @@ $("#play").addEventListener("click", () => {
 const total = p => VIDEOS.filter(v => v.p === p).length;
 $("#hed").textContent = "Asmongold has posted " + total("hasan") + " videos naming Hasan Piker since " + MON[first.getMonth()] + " " + first.getFullYear() + ", and " + (total("fuentes") === 1 ? "one" : total("fuentes")) + " naming Nick Fuentes";
 $("#srcs").innerHTML = "Claims trackers: " + SOURCES.map(s => '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.name) + '</a>').join(", ") + ".";
-$("#foot").textContent = "Data as of Dec 13, 2026. " + VIDEOS.length + " videos from " + CHANNELS.length + " channels; " + CLAIMS.filter(c => c.kind !== "right").length + " distinct claims and " + CLAIMS.filter(c => c.kind === "right").length + " points where a source shows someone was right, from three trackers. Titles are shown as posted.";
+$("#foot").textContent = "Data as of Dec 15, 2026. " + VIDEOS.length +  " videos from " + CHANNELS.length + " channels (" + VIDEOS.filter(v => v.w === "description").length + " name the person only in the description); " + CLAIMS.filter(c => c.kind !== "right").length + " distinct claims and " + CLAIMS.filter(c => c.kind === "right").length + " points where a source shows someone was right, from three trackers. Titles are shown as posted.";
 
 const ro = new ResizeObserver(draw); ro.observe(svg);
 render();
